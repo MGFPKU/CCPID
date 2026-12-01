@@ -1095,3 +1095,14 @@ For every user-requested data-filling item, record the inclusion gate before fil
 - Decision (01/12/2026): 用户确认中英文双侧更名；code VCN、组别（自愿性信息工具）、IFCMA 对应状态（新增路径）与工具 CHNVIIVCNI01S000（大型活动碳中和实施指南）均不变。
 - Rationale: 该路径的唯一工具是大型活动碳中和实施指南——规制对象是以碳中和声明为目的的温室气体核算、减排与抵消方法论（先减排后抵消、合格碳抵消准则、第三方核查），而非一般性的温室气体管理披露。原名 "Voluntary GHG management standards" 范围过宽（覆盖管理、披露等一般性温室气体管理行为），"自愿性碳中和框架" 与工具名称、VCN 代码及定义文本（framework 表述、碳中和声明聚焦）更为一致；后续如收录 ISO 14068/PAS 2060 类通用碳中和标准，该名称亦具有容纳力。IFCMA 对应关系不受影响（原即新增路径）。
 - Files updated: inputs/classification/approaches_cn.md（定义行与名称/代码表）、approaches_en.md（定义行与缩略表）、rules/schema.yaml（known_codes、组别依赖清单、全局列表）、outputs/CCPID_cn_voluntary_approaches.csv 与 CCPID_en_voluntary_approaches.csv（路径/Approach 单元格）、outputs/evidence_log.csv（方法/Approach 两行）、scripts/generate_english_from_chinese.py（路径映射与 VCN pin）、scripts/validate_dataset.py（CN-EN 路径对应表新增条目）。
+
+## 森林工具边界校准：ESPI02/ESPI05 维持分立并按财资环〔2024〕159号校准（已实施）
+
+- Decision (01/12/2026): 用户提出"森林生态保护修复补偿 与 天然林保护修复—森林保护修复补助 是否应为一个工具"。经原文复核（财资环〔2024〕159号，2024-12-05修订印发、废止财资环〔2024〕39号；黑龙江实施办法并轨条款）判定：**维持两个分立工具，不合并**。
+- Rationale: 159号第七条（三）在同一支出科目"森林生态保护修复补偿支出"下明确保留两个分项且机制不同——森林保护修复补助（地方统筹，因素法：数量50%/质量10%/生态贡献5%/国有林区转型发展35%，国有林业单位民生兜底，对应ESPI05）与非国有林生态保护补偿补助（按非国有国家级公益林和已落实管护责任的非国有天然商品林面积和补助标准测算，对应ESPI02）。39号（2024-05）曾将科目整体挂靠天然林规划，159号修订反而将两分项明确分立——中央层面最新意图为区分管理。两工具法源（森林法第七条 vs 第三十二条+厅字〔2019〕39号）、沿革（2001/2004基金 vs 1998/2000工程）、机制（面积×标准直补 vs 任务统筹）、受益主体（非国有林权人 vs 国有林业单位）均不同，符合本库分立规则。
+- 实施内容：
+  - CHNSUBESPI02S000 改名：森林生态保护修复补偿 → **非国有林生态保护补偿补助**（EN: Non-state forest ecological protection compensation subsidy；原制度名森林生态效益补偿保留于描述与沿革）。行内按159号校准为非国有口径：强度 16 元/亩/年（国有10元/亩移入沿革，注明2024-12起并入森林保护修复补助统筹）；覆盖增加"已落实管护责任的非国有天然商品林停伐奖励"（159号第七条）；受规制主体 家庭；企业（移除政府）；补贴分配机制改按159号第十四条面积×标准测算；支持期限注明资金实施期限至2027年。
+  - CHNSUBESPI05S000 天然林保护修复—森林保护修复补助：受规制主体 企业；政府（移除家庭）；受规制资产/活动明确国有林区线（国有林管护、社保、政社、抚育、停伐统筹）；非国有天然商品林停伐奖励归属修正为ESPI02线（更正 subsidy_audit_opinions_decisions_20261201.md 第36行既有归属）；补贴分配机制更新为159号第十四条因素法（50/10/5/35）；最近修订 23/07/2019 → 05/12/2024（159号，详情记录2019制度方案+159号+2025中长期规划三级沿革）。
+  - 两行法律文件链接修正：ESPI02 由已废止的财资环〔2024〕39号公报页改为 159号官方页（forestry.gov.cn/c/www/lczc/599960.jhtml），39号公报页移入其他网页链接；ESPI05 其他网页链接补充159号官方页。
+- Files updated: outputs/CCPID_cn_economic_instruments.csv 与 CCPID_en_economic_instruments.csv（ESPI02/ESPI05 两行）、outputs/evidence_log.csv、scripts/generate_english_from_chinese.py（FOREST_BOUNDARY_OVERRIDES）。
+
