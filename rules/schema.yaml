@@ -1027,6 +1027,7 @@ allowed_values:
     - Firms
     - Governments
     - Non-governmental organisations
+    - Financial institutions
   GHGs affected:
     - CO2
     - CH4
