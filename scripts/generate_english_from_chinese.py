@@ -200,7 +200,7 @@ _STRUCTURAL_TRANSLATIONS: dict[str, tuple[str, dict[str, str]]] = {
     "状态": ("Status", {"生效": "in force", "已终止": "ended", "已通过": "adopted", "计划实施": "scheduled", "不存在": "non-existent"}),
     "减缓相关性": ("Mitigation relevance", {"直接": "Direct", "间接": "Indirect", "不适用": "N/A"}),
     "管辖地名称": ("Jurisdiction name", {"N/A": "N/A"}),
-    "路径": ("Approach", {"单位产品能源消耗限额": "Energy intensity limit for industrial production", "能效标杆与基准管理": "Energy efficiency benchmark and baseline management", "产品和电器能效标签": "Energy labels for products and appliances", "建筑能效标签": "Energy labels for buildings", "车辆能效标签": "Energy labels for vehicles", "电器最低能源绩效标准（MEPS）": "Minimum Energy Performance Standards for Electric Appliances (MEPS)", "数据中心最低能源绩效标准（MEPS）": "Minimum Energy Performance Standards (MEPS) for data centres", "能源统计与审计": "Energy statistics and audit", "可持续信息披露": "Sustainability information disclosure", "温室气体排放报告": "Greenhouse gas emissions reporting", "绿色金融统计": "Green finance statistics", "金融机构环境绩效评价": "Financial institution environmental performance evaluation", "绿色金融治理框架": "Green finance governance framework", "产业指导目录": "Industry guidance catalogue", "可持续金融分类目录": "Sustainable finance taxonomy", "技术指导与推广": "Technical guidance and promotion", "能力建设计划": "Capacity building programme", "公众意识与行为引导": "Public awareness and behavioural guidance", "职业标准与技能开发": "Occupational standards and skills development", "教育体系建设": "Education system integration", "自愿性温室气体管理标准": "Voluntary GHG management standards", "可持续金融产品标准与标识": "Sustainable finance product standards and labels", "自愿性认证标识": "Voluntary certification and labelling scheme", "自愿碳市场": "Voluntary carbon market", "自愿性信息披露": "Voluntary information disclosure", "自愿性回收目标": "Voluntary recycling target", "碳抵消信用": "Offset credits", "强制性清洁生产审核": "Mandatory cleaner production audits", "自愿性对标与认定计划": "Voluntary benchmarking and recognition schemes", "可再生能源直接供电规则": "Renewable electricity direct supply rules", "绿色电力市场规则": "Green electricity market rules", "非电力可再生能源消费配额": "Non-electric renewable energy consumption quotas", "港口船舶岸电要求": "Port ship shore power requirements", "能源计量要求": "Energy metering requirements", "建筑最低能源绩效标准（MEPS）": "Minimum Energy Performance Standards (MEPS) for buildings", "建筑围护结构热工性能标准": "Building envelope thermal performance standards", "建筑可再生能源系统配置要求": "Renewable energy system installation requirements for buildings", "环境影响评价": "Environmental impact assessment", "投资项目节能减排评价": "Energy and carbon review for investment projects", "公共机构能源绩效管理框架": "Energy performance management framework for public institutions", "电动机最低能源绩效标准（MEPS）": "Minimum Energy Performance Standards (MEPS) for electric motors", "公共资本投资支持": "Public capital investment support", "政府资助研发计划": "Government-funded R&D programmes", "可交易可再生能源证书/配额/RPS": "Tradable renewable electricity credits, quota or tradable performance standards", "气候绩效评估考核": "Climate performance assessment and evaluation", "政府投资基金": "Government investment fund", "央行绿色抵押品框架": "Central bank green collateral framework", "央行定向再贷款": "Central bank targeted relending", "贷款利息补贴": "Interest subsidy", "车辆报废补贴": "Vehicle scrappage subsidy", "自愿调峰能力与并网承诺": "Voluntary capacity provision and grid-connection commitments", "热泵和冷水机组最低能源绩效标准（MEPS）": "Minimum Energy Performance Standards (MEPS) for heat pumps and water chillers"}),
+    "路径": ("Approach", {"单位产品能源消耗限额": "Energy intensity limit for industrial production", "能效标杆与基准管理": "Energy efficiency benchmark and baseline management", "产品和电器能效标签": "Energy labels for products and appliances", "建筑能效标签": "Energy labels for buildings", "车辆能效标签": "Energy labels for vehicles", "电器最低能源绩效标准（MEPS）": "Minimum Energy Performance Standards for Electric Appliances (MEPS)", "数据中心最低能源绩效标准（MEPS）": "Minimum Energy Performance Standards (MEPS) for data centres", "能源统计与审计": "Energy statistics and audit", "可持续信息披露": "Sustainability information disclosure", "温室气体排放报告": "Greenhouse gas emissions reporting", "绿色金融统计": "Green finance statistics", "金融机构环境绩效评价": "Financial institution environmental performance evaluation", "绿色金融治理框架": "Green finance governance framework", "产业指导目录": "Industry guidance catalogue", "可持续金融分类目录": "Sustainable finance taxonomy", "技术指导与推广": "Technical guidance and promotion", "能力建设计划": "Capacity building programme", "公众意识与行为引导": "Public awareness and behavioural guidance", "职业标准与技能开发": "Occupational standards and skills development", "教育体系建设": "Education system integration", "自愿性碳中和框架": "Voluntary carbon neutrality frameworks", "可持续金融产品标准与标识": "Sustainable finance product standards and labels", "自愿性认证标识": "Voluntary certification and labelling scheme", "自愿碳市场": "Voluntary carbon market", "自愿性信息披露": "Voluntary information disclosure", "自愿性回收目标": "Voluntary recycling target", "碳抵消信用": "Offset credits", "强制性清洁生产审核": "Mandatory cleaner production audits", "自愿性对标与认定计划": "Voluntary benchmarking and recognition schemes", "可再生能源直接供电规则": "Renewable electricity direct supply rules", "绿色电力市场规则": "Green electricity market rules", "非电力可再生能源消费配额": "Non-electric renewable energy consumption quotas", "港口船舶岸电要求": "Port ship shore power requirements", "能源计量要求": "Energy metering requirements", "建筑最低能源绩效标准（MEPS）": "Minimum Energy Performance Standards (MEPS) for buildings", "建筑围护结构热工性能标准": "Building envelope thermal performance standards", "建筑可再生能源系统配置要求": "Renewable energy system installation requirements for buildings", "环境影响评价": "Environmental impact assessment", "投资项目节能减排评价": "Energy and carbon review for investment projects", "公共机构能源绩效管理框架": "Energy performance management framework for public institutions", "电动机最低能源绩效标准（MEPS）": "Minimum Energy Performance Standards (MEPS) for electric motors", "公共资本投资支持": "Public capital investment support", "政府资助研发计划": "Government-funded R&D programmes", "可交易可再生能源证书/配额/RPS": "Tradable renewable electricity credits, quota or tradable performance standards", "气候绩效评估考核": "Climate performance assessment and evaluation", "政府投资基金": "Government investment fund", "央行绿色抵押品框架": "Central bank green collateral framework", "央行定向再贷款": "Central bank targeted relending", "贷款利息补贴": "Interest subsidy", "车辆报废补贴": "Vehicle scrappage subsidy", "自愿调峰能力与并网承诺": "Voluntary capacity provision and grid-connection commitments", "热泵和冷水机组最低能源绩效标准（MEPS）": "Minimum Energy Performance Standards (MEPS) for heat pumps and water chillers"}),
     "受规制资产（状态）": ("Asset (Status)", {"新建": "New", "既有": "Existing", "新建；既有": "New; Existing", "N/A": "N/A"}),
     "减缓效果": ("Mitigation effect", {"正向": "Positive", "未知": "Unknown", "N/A": "N/A"}),
 }
@@ -9670,7 +9670,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
     },
     "CHNVIIVCNI01S000": {
         "Group": "Voluntary information instruments",
-        "Approach": "Voluntary GHG management standards",
+        "Approach": "Voluntary carbon neutrality frameworks",
         "Emission sector": "Cross-sectoral",
         "Sub-sector": "N/A",
         "Domestic instrument name": "大型活动碳中和实施指南",
@@ -11351,7 +11351,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
     "CHNFRMDRMI01S000": {
         "Instrument / subscheme": "Instrument",
         "Group": "Framework standards",
-        "Approach": "Electricity market participation rules",
+        "Approach": "Electricity market demand response participation rules",
         "Emission sector": "Energy",
         "Sub-sector": "Electricity",
         "Domestic instrument name": "电力市场需求响应参与规则",
@@ -11665,10 +11665,10 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
         "Legal document": "http://www.npc.gov.cn/npc/c2/kgfb/202603/t20260312_453175.html",
         "Other weblinks": "https://www.ss.gov.cn/fssscgj/gkmlpt/content/7/7198/post_7198290.html",
     },
-    "CHNTECEMRI01S000": {
-        "Policy Instrument ID": "CHNTECEMRI01S000",
+    "CHNFRMEMRI01S000": {
+        "Policy Instrument ID": "CHNFRMEMRI01S000",
         "Instrument / subscheme": "Instrument",
-        "Group": "Technology standards",
+        "Group": "Framework standards",
         "Approach": "Energy metering requirements",
         "Emission sector": "Cross-sectoral",
         "Sub-sector": "N/A",

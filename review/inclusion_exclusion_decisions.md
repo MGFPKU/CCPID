@@ -1077,3 +1077,21 @@ For every user-requested data-filling item, record the inclusion gate before fil
 - CHNSUBESPI05S000 天然林保护修复—森林保护修复补助：改名（原名"天然林保护工程"入沿革）；法律文件名称补充《林业草原生态保护恢复资金管理办法》；12.37 亿公顷等错误数据已清除，面积改亩口径，GHG 覆盖（绝对量）为 N/A。
 - CHNSUBESPI02S000 森林生态保护修复补偿：补贴：年度预算/支出→N/A（公益林补偿与天然林保护修复补助整合后无法拆分单项口径），约 180 亿元/年历史口径移入描述。
 - Files updated: outputs CSVs（CN+EN）、outputs/evidence_log.csv、generate_english_from_chinese.py（TIS03 子方案）；run_pipeline.py 6/6 通过，validate_dataset.py 106 个问题全部为既有基线，无新增问题。
+
+## Approach rename: 需求响应市场参与规则 → 电力市场需求响应参与规则 / Electricity market participation rules → Electricity market demand response participation rules
+
+- Decision (01/12/2026): 用户确认中英文双侧更名；code DRM 与工具 CHNFRMDRMI01S000 不变。
+- Rationale: 中文原名缺"电力"限定且与其唯一工具名称不一致；英文原名 "Electricity market participation rules" 未体现"需求响应"，范围宽于该路径实际规制对象（需求侧资源参与批发市场交易），改后中英文逐词对应。IFCMA 对应关系不受影响——定义文本保留"directly corresponds to the electricity market regulations example under IFCMA Framework standards"表述，对应状态列仍为直接对应。GPC（可再生能源直接供电规则）与 GRM（绿色电力市场规则）经复核维持分设——前者规制专线直供的物理安排（发改能源〔2025〕650号/〔2026〕688号），后者规制组织化绿电交易（证随电走，发改能源规〔2025〕1656号），法律依据与规制行为均不同。
+- Files updated: inputs/classification/approaches_cn.md（主表与定义）、approaches_en.md（主表与定义）、rules/schema.yaml（known_codes 与 allowed_values）、outputs/CCPID_cn_regulatory_instruments.csv 与 CCPID_en_regulatory_instruments.csv（路径单元格）、outputs/evidence_log.csv（方法/Approach 两行）、scripts/validate_dataset.py（CN-EN 路径对应表）、scripts/generate_english_from_chinese.py（DRM01 pin）。
+
+## Group move: 能源计量要求 技术标准 → 框架性规制（工具 CHNTECEMRI01S000 → CHNFRMEMRI01S000）
+
+- Decision (01/12/2026): 用户确认移入框架性规制；工具 ID 随组别代码调整为 CHNFRMEMRI01S000（TEC→FRM，沿用 S23/S24 迁移先例）；路径代码 EMR 与名称、IFCMA 对应状态（细分路径）不变。本裁定同时纠正 20261118 裁决（final_review_decisions_20261118.md 三）的执行偏差——原裁决即指定 CHNFRMEMRI01S000 / Framework standards，此前误实施为技术标准。
+- Rationale: 按 IFCMA 定义，技术标准的核心判断标准是强制采用或禁止特定投入、技术或生产设计；框架性规制是对生产过程、管理流程或市场运行提出要求而不强制特定生产技术或绩效结果——IFCMA 框架性规制示例明确列举强制建立能源管理体系（如 ISO 50001）的要求。GB 17167-2025 的要求（按规定比例配备计量器具、建立能源计量管理制度、配备计量人员、保证数据准确可靠、检定校准）核心是建立计量管理和数据质量保障制度，为能源统计、能耗监测和节能监管提供基础，而非强制采用特定生产技术。计量器具是管理基础设施，不是生产投入或生产技术。与 EEM（企业能源管理义务）的边界维持：本工具规定计量基础设施与数据质量规则，EEM 规定完整的企业内部能源管理体系。
+- Files updated: inputs/classification/approaches_cn.md 与 approaches_en.md（定义行改写为框架性规制表述并补充 IFCMA 依据）、rules/schema.yaml（组别依赖清单：从技术标准移除、加入框架性规制）、outputs CN/EN 规制 CSV（ID 与组别单元格）、scripts/generate_english_from_chinese.py（pin 键名与 Group/ID 值）、outputs/evidence_log.csv（原行 ID 更新 + 组别/ID 迁移两行）。
+
+## Approach rename: 自愿性温室气体管理标准 → 自愿性碳中和框架 / Voluntary GHG management standards → Voluntary carbon neutrality frameworks
+
+- Decision (01/12/2026): 用户确认中英文双侧更名；code VCN、组别（自愿性信息工具）、IFCMA 对应状态（新增路径）与工具 CHNVIIVCNI01S000（大型活动碳中和实施指南）均不变。
+- Rationale: 该路径的唯一工具是大型活动碳中和实施指南——规制对象是以碳中和声明为目的的温室气体核算、减排与抵消方法论（先减排后抵消、合格碳抵消准则、第三方核查），而非一般性的温室气体管理披露。原名 "Voluntary GHG management standards" 范围过宽（覆盖管理、披露等一般性温室气体管理行为），"自愿性碳中和框架" 与工具名称、VCN 代码及定义文本（framework 表述、碳中和声明聚焦）更为一致；后续如收录 ISO 14068/PAS 2060 类通用碳中和标准，该名称亦具有容纳力。IFCMA 对应关系不受影响（原即新增路径）。
+- Files updated: inputs/classification/approaches_cn.md（定义行与名称/代码表）、approaches_en.md（定义行与缩略表）、rules/schema.yaml（known_codes、组别依赖清单、全局列表）、outputs/CCPID_cn_voluntary_approaches.csv 与 CCPID_en_voluntary_approaches.csv（路径/Approach 单元格）、outputs/evidence_log.csv（方法/Approach 两行）、scripts/generate_english_from_chinese.py（路径映射与 VCN pin）、scripts/validate_dataset.py（CN-EN 路径对应表新增条目）。

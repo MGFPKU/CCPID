@@ -475,7 +475,7 @@ global_validation_rules:
         "Tradable performance standards": TPS
         "Tradable renewable electricity credits, quota or tradable performance standards": REC
         Offset credits: OFC
-        Electricity market participation rules: DRM
+        Electricity market demand response participation rules: DRM
         Energy labels for buildings: ELB
         Energy labels for products and appliances: ELP
         Energy labels for vehicles: ELV
@@ -492,7 +492,7 @@ global_validation_rules:
         Occupational standards and skills development: OSS
         Education system integration: ESI
         Sustainable finance taxonomy: SFT
-        Voluntary GHG management standards: VCN
+        Voluntary carbon neutrality frameworks: VCN
         Voluntary carbon market: VCM
         Voluntary certification and labelling scheme: VLB
         Sustainable finance product standards and labels: SFP
@@ -759,13 +759,14 @@ allowed_values:
     Framework standards:
       - Target responsibility system
       - Enterprise energy management obligation
+      - Energy metering requirements
       - Capacity replacement
       - Livestock and poultry farming environmental management requirements
       - Extended producer responsibility
       - Industrial transition governance
       - Renewable priority dispatch
       - Renewable electricity direct supply rules
-      - Electricity market participation rules
+      - Electricity market demand response participation rules
       - Green electricity market rules
       - Production scheduling mandate
       - Eco-environmental zoning
@@ -816,7 +817,6 @@ allowed_values:
       - Biofuel quotas for maritime fuels
       - Bans and phase-outs of plastic products
       - Port ship shore power requirements
-      - Energy metering requirements
       - Non-electric renewable energy consumption quotas
       - Renewable energy system installation requirements for buildings
     Public investment:
@@ -844,7 +844,7 @@ allowed_values:
       - Education system integration
     Voluntary information instruments:
       - Sustainable finance taxonomy
-      - Voluntary GHG management standards
+      - Voluntary carbon neutrality frameworks
       - Voluntary certification and labelling scheme
       - Sustainable finance product standards and labels
       - Voluntary information disclosure
@@ -912,7 +912,7 @@ allowed_values:
     - Occupational standards and skills development
     - Education system integration
     - Sustainable finance taxonomy
-    - Voluntary GHG management standards
+    - Voluntary carbon neutrality frameworks
     - Voluntary carbon market
     - Voluntary certification and labelling scheme
     - Sustainable finance product standards and labels
@@ -925,7 +925,7 @@ allowed_values:
     - Target responsibility system
     - Enterprise energy management obligation
     - Renewable electricity direct supply rules
-    - Electricity market participation rules
+    - Electricity market demand response participation rules
     - Green electricity market rules
     - Building envelope thermal performance standards
     - Building/envelope airtightness requirements
