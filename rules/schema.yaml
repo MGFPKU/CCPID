@@ -455,6 +455,7 @@ global_validation_rules:
         Low-emission equipment purchase subsidy: MPS
         Performance-based technology deployment subsidy: TDR
         Demand response compensation: DRC
+        Enterprise investment subsidy: EIS
         GHG tax: GHT
         CIT incentive: CIT
         Vehicle purchase tax incentive: VPT
@@ -687,6 +688,21 @@ allowed_values:
       - Voluntary information instruments
       - Voluntary trading systems
       - Voluntary targets
+  # --- Subsidies boundary notes (2026-12-01 classification review; see review/subsidy_review_decisions_20261201.md section 6) ---
+  # (1) Boundary: Subsidies = fiscal/financial transfers from government to non-government recipients
+  #     (grants, price-related payments incl. FIT and CfD, interest subsidies, concessional loans and
+  #     guarantees, reward-in-lieu-of-subsidy). Public investment = government's own investment,
+  #     procurement or capital injection where the funded and executing entity is the government itself.
+  #     Administered prices = government-set or regulated prices/tariffs with no fiscal transfer.
+  # (2) Classification is independent of the climate-attribute judgement: classify by operating mechanism;
+  #     judge mitigation relevance (Direct/Indirect) separately per instrument or subscheme.
+  # (3) Renewable electricity contract for difference (ECD) is a Subsidy per IFCMA (bidirectional price-
+  #     difference settlement guaranteeing a fixed/indexed price per unit of renewable electricity).
+  #     CfD-type mechanisms must NOT be classified under Administered prices.
+  # (4) Central bank green collateral framework (CGF) and Central bank targeted relending (CTR) are CCPID
+  #     extended-classification applications of the IFCMA subsidy definition (indirect monetary
+  #     incentives). Rows must disclose the extension rationale and note the indirect incentive
+  #     mechanism; compare separately against IFCMA.
   Group_Approach_dependencies:
     Subsidies:
       - Carbon contract for difference
@@ -708,6 +724,7 @@ allowed_values:
       - Low-emission equipment purchase subsidy
       - Performance-based technology deployment subsidy
       - Demand response compensation
+      - Enterprise investment subsidy
     Taxes:
       - GHG tax
       - CIT incentive
@@ -857,6 +874,7 @@ allowed_values:
     - Low-emission equipment purchase subsidy
     - Performance-based technology deployment subsidy
     - Demand response compensation
+    - Enterprise investment subsidy
     - GHG tax
     - CIT incentive
     - Vehicle purchase tax incentive

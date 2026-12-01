@@ -114,6 +114,7 @@ VALUE_ALIASES = {
     "回收处理奖补": "Recycling and treatment subsidy",
     "低排放设备购置补贴": "Low-emission equipment purchase subsidy",
     "技术应用绩效奖励": "Performance-based technology deployment subsidy",
+    "企业投资补助": "Enterprise investment subsidy",
     "公共资本投资支持": "Public capital investment support",
     "政府投资基金": "Government investment fund",
     "政府资助研发计划": "Government-funded R&D programmes",
