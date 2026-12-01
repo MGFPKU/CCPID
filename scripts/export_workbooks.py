@@ -37,7 +37,7 @@ LANG_CONFIG = {
         "overview_sheet": "工具总览",
         "summary_sheet": "概览",
         "cover_sheet": "封面",
-        "approaches_headers": ["类别", "组别", "路径", "缩写", "定义", "排放部门", "减缓相关性", "工具数量", "IFCMA对应状态", "IFCMA对应路径或组别"],
+        "approaches_headers": ["类别", "组别", "路径", "缩写", "定义", "排放部门", "减缓相关性", "工具数量", "IFCMA对应状态"],
         "sheets": {
             "economic_instruments": "经济工具",
             "regulatory_instruments": "规制工具",
@@ -66,7 +66,6 @@ LANG_CONFIG = {
             "Mitigation relevance",
             "Number of instruments",
             "IFCMA alignment status",
-            "IFCMA reference approach or group",
         ],
         "sheets": {
             "economic_instruments": "Economic instruments",
@@ -1016,50 +1015,6 @@ def ifcma_status_cn(classification: dict[str, str], en_lookup: dict[str, dict[st
     return IFCMA_STATUS_CN.get(status, status)
 
 
-IFCMA_REF_CN = {
-    "Subsidies (group)": "补贴（组别）",
-    "Public investment (group)": "公共投资（组别）",
-    "Framework standards (group)": "框架性规制（组别）",
-    "Performance standards (group)": "绩效标准（组别）",
-    "Technology standards (group)": "技术标准（组别）",
-    "Voluntary information instruments (group)": "自愿性信息工具（组别）",
-    "Voluntary targets (group)": "自愿性目标（组别）",
-    "Subsidies": "补贴",
-    "Taxes": "税收",
-    "Labels": "标签",
-    "Reporting requirements": "报告与披露要求",
-    "Capacity building and public awareness": "能力建设与公众意识",
-    "Framework standards": "框架性规制",
-    "Performance standards": "绩效标准",
-    "Technology standards": "技术标准",
-    "Environmental auditing": "环境审计",
-    "Public investment": "公共投资",
-    "Public appraisal rules": "公共评估规则",
-    "Minimum energy performance standards": "最低能源绩效标准（MEPS）",
-    "GHG emission standards": "温室气体排放标准",
-    "Payments for ecosystem services": "生态系统服务付费",
-    "Mandatory renewable energy consumption quotas": "强制性可再生能源消费配额",
-    "Renewable electricity contract for difference": "可再生电力差价合约（CfD）",
-    "Production energy intensity standards": "生产能源强度标准",
-    "Climate performance appraisal of subnational governments": "地方政府气候绩效考核",
-    "MEPS for cooking systems": "烹饪系统MEPS",
-    "MEPS for lighting systems": "照明系统MEPS",
-    "MEPS for spatial cooling": "空间制冷MEPS",
-    "MEPS for water heating": "热水系统MEPS",
-    "MEPS for electric motors (IFCMA group: Technology standards)": "电动机MEPS（IFCMA组别：技术标准）",
-}
-
-
-def ifcma_ref_cn(classification: dict[str, str], en_lookup: dict[str, dict[str, str]]) -> str:
-    en_name = classification.get("路径_en", "")
-    en_ref = en_lookup.get(normalise_key(en_name), {}).get("IFCMA reference approach or group", "")
-    if not en_ref:
-        return ""
-    if en_ref == "N/A":
-        return "N/A"
-    if normalise_key(en_ref) == normalise_key(en_name):
-        return classification.get("路径", "")
-    return IFCMA_REF_CN.get(en_ref, en_ref)
 APPROACHES_DATA_ROW_HEIGHTS = [
     99.75,
     128.25,
@@ -1250,7 +1205,6 @@ def write_approaches_sheet(wb, lang: str, csv_data: list[tuple[list[str], list[d
                     "；".join(summary["relevance"]),
                     len(summary["ids"]),
                     ifcma_status_cn(classification, en_lookup),
-                    ifcma_ref_cn(classification, en_lookup),
                 ]
             )
         else:
@@ -1265,7 +1219,6 @@ def write_approaches_sheet(wb, lang: str, csv_data: list[tuple[list[str], list[d
                     "; ".join(summary["relevance"]),
                     len(summary["ids"]),
                     classification.get("IFCMA alignment status", ""),
-                    classification.get("IFCMA reference approach or group", ""),
                 ]
             )
         data_row = ws.max_row
@@ -1289,7 +1242,7 @@ def write_approaches_sheet(wb, lang: str, csv_data: list[tuple[list[str], list[d
     for row in ws.iter_rows(min_row=2):
         for cell in row:
             cell.alignment = Alignment(wrap_text=True, vertical="top")
-    for index, width in enumerate([18, 22, 36, 14, 100, 28, 20, 24, 26, 36], start=1):
+    for index, width in enumerate([18, 22, 36, 14, 100, 28, 20, 24, 26], start=1):
         ws.column_dimensions[get_column_letter(index)].width = width
     ws.freeze_panes = "A2"
 
