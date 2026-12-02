@@ -469,6 +469,8 @@ global_validation_rules:
         Environmental pollution tax: EPT
         Consumption tax incentive: CTI
         Parafiscal levy exemption: PLE
+        Parafiscal levy: PFL
+        Resource tax incentive: RTI
         Urban land use tax incentive: ULT
         Emissions trading system: ETS
         Tradable energy efficiency obligations or certificates: EEO
@@ -739,6 +741,8 @@ allowed_values:
       - Environmental pollution tax
       - Consumption tax incentive
       - Parafiscal levy exemption
+      - Parafiscal levy
+      - Resource tax incentive
       - Urban land use tax incentive
     Trading systems:
       - Emissions trading system
@@ -888,6 +892,8 @@ allowed_values:
     - Environmental pollution tax
     - Consumption tax incentive
     - Parafiscal levy exemption
+    - Parafiscal levy
+    - Resource tax incentive
     - Urban land use tax incentive
     - Emissions trading system
     - Tradable energy efficiency obligations or certificates

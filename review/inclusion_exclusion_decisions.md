@@ -1106,3 +1106,9 @@ For every user-requested data-filling item, record the inclusion gate before fil
   - 两行法律文件链接修正：ESPI02 由已废止的财资环〔2024〕39号公报页改为 159号官方页（forestry.gov.cn/c/www/lczc/599960.jhtml），39号公报页移入其他网页链接；ESPI05 其他网页链接补充159号官方页。
 - Files updated: outputs/CCPID_cn_economic_instruments.csv 与 CCPID_en_economic_instruments.csv（ESPI02/ESPI05 两行）、outputs/evidence_log.csv、scripts/generate_english_from_chinese.py（FOREST_BOUNDARY_OVERRIDES）。
 
+
+
+- Decision (02/12/2026): 一般性数码和智能产品购新补贴不纳入CCPID收录范围；已收录的数码和智能产品购新子方案（CHNSUBTISI03S002）删除，父工具改为只反映家电以旧换新补贴口径。
+- Rationale: 数码购新补贴（商办流通函〔2025〕7号及2026年通知第469号中数码部分）不要求交旧、无能效门槛、主要目的为消费促进，无可信温室气体减缓路径，按CCPID收录口径（纳入要求存在可信的温室气体影响路径）应排除。家电以旧换新部分要求交旧购新、设能效门槛，减缓路径明确，保留。
+- 实施内容：删除 CHNSUBTISI03S002 行及其证据条目；父工具 CHNSUBTISI03S000 更名为家电以旧换新补贴，描述、受规制资产、强度、补贴限额、管理机构、法律文件等字段同步只反映家电子方案口径，父行减缓效果 未知→正向。依据：review/economic_instruments_review_decisions_20261202.md 第六节。
+- 实施补记（02/12/2026，管线验证）：数码子方案删除后，剩余子方案 CHNSUBTISI03S001（家电以旧换新补贴）与父工具范围完全一致（同名、同强度、同支持期限），不再承载拆分信息。为符合"父工具+子方案需承载差异化信息"的库口径，删除 S001 行及其证据条目；其独有的合规计算方法II细节（2024-2025年2级15%、1级另加5%、每件2000元）与行动方案网页链接（gov.cn 202403）并入父行 CHNSUBTISI03S000。TIS03 由此成为单行工具，与其同族工具 TIS02/TIS04/TIS06 结构一致。
