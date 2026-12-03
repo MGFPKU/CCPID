@@ -63,13 +63,17 @@ Source: `inputs/attribute definitions.xlsx`
 
 - Field name: Emission sector
 - Attribute type: Classification
-- Definition: Indicates the IPCC sector classification
+- Definition: Indicates the emission sector, determined by the assets and activities regulated by the instrument and their corresponding GHG emission sources (referencing IPCC emission source categories)
 - Allowed values:
-  - Energy, transport, buildings, industry, AFOLU, waste
+  - Energy, transport, buildings, industry, AFOLU, waste, cross-sectoral
 - Examples:
   - Not specified in source workbook.
 - Notes:
   - Entry type: Categorical
+  - End-use product energy-efficiency standards are assigned by the emission source at the use stage, not by the manufacturing industry of the producer.
+  - Energy production, processing, conversion, transmission and distribution, and fossil fuel extraction are assigned to Energy (the energy supply and conversion stage).
+  - Instruments covering multiple sectors may list multiple sectors.
+  - Comprehensive instruments spanning all sectors are assigned to Cross-sectoral.
 - Common mistakes:
   - Not specified in source workbook.
 

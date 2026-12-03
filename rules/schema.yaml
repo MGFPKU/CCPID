@@ -511,6 +511,7 @@ global_validation_rules:
         Extended producer responsibility: EPR
         Industrial transition governance: ITG
         Renewable priority dispatch: RPD
+        Guaranteed purchase of renewable electricity: GPA
         Renewable electricity direct supply rules: GPC
         Green electricity market rules: GRM
         Production scheduling mandate: PSM
@@ -571,6 +572,7 @@ global_validation_rules:
         Environmental impact assessment: EIA
         Energy and carbon review for investment projects: ECR
         Mandatory cleaner production audits: EAR
+        Cleaner production audit: CPA
         Ship energy consumption reporting: SEC
   blank_values:
     allowed_when_unknown:
@@ -666,6 +668,19 @@ global_validation_rules:
       - "Distinguish the government's own investment, procurement, and decision rules from regulatory obligations imposed on enterprises or projects. Whether the regulated entity is the government or a non-government agent determines the Government investment and consumption vs Regulatory category."
       - "Voluntary participation does not imply the Voluntary approaches category. Distinguish voluntary project development, voluntary purchase, and voluntary trading participation from voluntary trading systems, government-issued offset credits, and mandatory compliance arrangements; the binding test is the operating mechanism and the legal obligation."
       - "For CCPID-specific groups or approaches, record their IFCMA correspondence (alignment status) and the extension rationale to preserve international comparability."
+  emission_sector:
+    rule: "The Emission sector is determined by the assets and activities regulated by the instrument and their corresponding GHG emission sources, referencing IPCC emission source categories."
+    rule_cn: "排放部门依据政策工具所规制的资产、活动及其对应温室气体排放源确定（参考 IPCC 排放源部门分类）。"
+    component_rules:
+      - "End-use product energy-efficiency standards are assigned by the emission source at the use stage, not by the manufacturing industry of the producer."
+      - "Energy production, processing, conversion, transmission and distribution, and fossil fuel extraction are assigned to Energy (the energy supply and conversion stage)."
+      - "Instruments covering multiple sectors may list multiple sectors."
+      - "Comprehensive instruments spanning all sectors are assigned to Cross-sectoral."
+    component_rules_cn:
+      - "终端用能产品能效标准按使用阶段排放源而非制造企业行业定部门。"
+      - "能源生产、加工、转换、输配及化石燃料开采按能源供应和转换环节归能源。"
+      - "跨多部门可并列标注。"
+      - "综合性工具归跨部门。"
 
 allowed_values:
   Group:
@@ -769,6 +784,7 @@ allowed_values:
       - Extended producer responsibility
       - Industrial transition governance
       - Renewable priority dispatch
+      - Guaranteed purchase of renewable electricity
       - Renewable electricity direct supply rules
       - Electricity market demand response participation rules
       - Green electricity market rules
@@ -835,6 +851,7 @@ allowed_values:
       - Energy performance management framework for public institutions
     Reporting requirements:
       - Energy statistics and audit
+      - Cleaner production audit
       - Sustainability information disclosure
       - Greenhouse gas emissions reporting
       - Green finance statistics
@@ -931,6 +948,7 @@ allowed_values:
     - Target responsibility system
     - Enterprise energy management obligation
     - Renewable electricity direct supply rules
+    - Guaranteed purchase of renewable electricity
     - Electricity market demand response participation rules
     - Green electricity market rules
     - Building envelope thermal performance standards
@@ -976,6 +994,7 @@ allowed_values:
     - Environmental impact assessment
     - Energy and carbon review for investment projects
     - Mandatory cleaner production audits
+    - Cleaner production audit
     - Port ship shore power requirements
     - Renewable energy system installation requirements for buildings
     - Mandatory waste sorting
