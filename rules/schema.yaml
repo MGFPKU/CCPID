@@ -679,11 +679,13 @@ global_validation_rules:
       - "Energy production, processing, conversion, transmission and distribution, and fossil fuel extraction are assigned to Energy (the energy supply and conversion stage)."
       - "Instruments covering multiple sectors may list multiple sectors."
       - "Comprehensive instruments spanning all sectors are assigned to Cross-sectoral."
+      - "Building energy efficiency, building envelope thermal performance and building renewable energy configuration standards are assigned to Buildings; Industry applies only to instruments directly targeting industrial production processes and industrial energy consumption."
     component_rules_cn:
       - "终端用能产品能效标准按使用阶段排放源而非制造企业行业定部门。"
       - "能源生产、加工、转换、输配及化石燃料开采按能源供应和转换环节归能源。"
       - "跨多部门可并列标注。"
       - "综合性工具归跨部门。"
+      - "建筑节能、建筑围护结构和建筑可再生能源配置标准归建筑；工业仅适用于直接针对工业生产工艺和工业生产能源消费的工具。"
 
 allowed_values:
   Group:

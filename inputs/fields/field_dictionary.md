@@ -74,6 +74,7 @@ Source: `inputs/attribute definitions.xlsx`
   - Energy production, processing, conversion, transmission and distribution, and fossil fuel extraction are assigned to Energy (the energy supply and conversion stage).
   - Instruments covering multiple sectors may list multiple sectors.
   - Comprehensive instruments spanning all sectors are assigned to Cross-sectoral.
+  - Building energy efficiency, building envelope thermal performance and building renewable energy configuration standards are assigned to Buildings; Industry applies only to instruments directly targeting industrial production processes and industrial energy consumption.
 - Common mistakes:
   - Not specified in source workbook.
 
