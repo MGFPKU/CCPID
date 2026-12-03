@@ -504,6 +504,7 @@ global_validation_rules:
         Voluntary capacity provision and grid-connection commitments: VCP
         Speed limits: SPD
         Energy performance management framework for public institutions: EPM
+        Climate considerations in public investment appraisal: CIP
         Target responsibility system: TRS
         Enterprise energy management obligation: EEM
         Capacity replacement: CAP
@@ -847,6 +848,7 @@ allowed_values:
       - Green public procurement
     Public appraisal rules:
       - Strategic environmental assessment
+      - Climate considerations in public investment appraisal
       - Climate performance assessment and evaluation
       - Energy performance management framework for public institutions
     Reporting requirements:
@@ -990,6 +992,7 @@ allowed_values:
     - Government investment fund
     - Green public procurement
     - Strategic environmental assessment
+    - Climate considerations in public investment appraisal
     - Climate performance assessment and evaluation
     - Environmental impact assessment
     - Energy and carbon review for investment projects

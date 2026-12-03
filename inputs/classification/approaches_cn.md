@@ -202,6 +202,7 @@
 | Approach | 中文名称 | 中文定义 | IFCMA对应状态 |
 |---|---|---|---|
 | Strategic environmental assessment | 战略环境评价 | 战略环境评价是对政府政策、规划和计划等决策进行环境影响评估的规制工具。要求规划编制机关在规划编制过程中组织开展环境影响评价，编制环境报告，征求公众和相关部门的意见，并将环评结论作为规划审批决策的重要依据。通过对战略层面决策施加包括气候减缓在内的环境评估，从决策源头预防或减轻不良环境影响，处于项目层面评价的上游。 | 直接对应 |
+| Climate considerations in public investment appraisal | 公共投资评估中的气候因素考量 | 公共投资评估中的气候因素考量要求政府投资项目的可行性研究等前期评估论证纳入气候相关因素，包括项目碳排放测算、与碳达峰碳中和目标的符合性分析、节能措施与能耗水平论证、绿色低碳技术应用评估等。该路径将气候考量嵌入政府投资决策的评估规则，通过改变投资决策标准引导公共资金投向更低碳的项目，属于对公共投资项目决策程序的规制，与公共资本投资支持、政府投资基金等资金类工具相区别。 | 直接对应 |
 | Climate performance assessment and evaluation | 气候绩效评估考核 | 气候绩效评估考核是建立量化气候相关绩效指标、定期测量核验进展、并将评估结果应用于强化气候目标问责与激励的治理工具。指标可涵盖温室气体减排、可再生能源部署、能效提升及其他与气候相关的维度。评估框架可适用于各级政府、公共机构或其他指定实体。 | 直接对应 |
 | Energy performance management framework for public institutions | 公共机构能源绩效管理框架 | 对政府机构、学校、医院等公共部门实体的能源消耗建立治理流程和制度框架的评估工具。典型要素包括能源消耗目标设定与绩效评估、能源消耗定额或预算管理、能源计量与统计报告义务、针对既有设施的定期能源审计及整改跟踪，以及对节能产品和服务的优先采购要求。与绩效标准的区别在于，该工具建立的是制度化的治理流程（规划—预算—审计—评估），而非针对单个设备或建筑直接规定能源绩效的技术阈值。 | 细分路径 |
 
@@ -370,6 +371,7 @@
 | Two-part heat tariff | 两部制热价 | TPT |
 | Green public procurement | 绿色公共采购 | GPP |
 | Strategic environmental assessment | 战略环境评价 | SEA |
+| Climate considerations in public investment appraisal | 公共投资评估中的气候因素考量 | CIP |
 | Climate performance assessment and evaluation | 气候绩效评估考核 | CPA |
 | Environmental impact assessment | 环境影响评价 | EIA |
 | Energy and carbon review for investment projects | 投资项目节能减排评价 | ECR |

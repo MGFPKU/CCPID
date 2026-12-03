@@ -121,6 +121,7 @@ VALUE_ALIASES = {
     "公共投资": "Public investment",
     "公共采购": "Public procurement",
     "绿色公共采购": "Green public procurement",
+    "公共投资评估中的气候因素考量": "Climate considerations in public investment appraisal",
     "中国": "CHN",
     "国家": "national",
     "供给侧": "Supply-side",
