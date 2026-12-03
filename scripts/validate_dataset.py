@@ -218,6 +218,21 @@ DEFAULT_OFFICIAL_DOMAIN_SUFFIXES = (
     ".europa.eu",
     ".unfccc.int",
     ".oecd.org",
+    # Chinese official non-government domains (verified issuers/platforms)
+    ".sse.com.cn",  # Shanghai Stock Exchange
+    ".szse.cn",  # Shenzhen Stock Exchange
+    ".bse.cn",  # Beijing Stock Exchange
+    ".nafmii.org.cn",  # National Association of Financial Market Institutional Investors
+    ".casc.org.cn",  # Accounting Standards Committee (Ministry of Finance)
+    ".spc.org.cn",  # China Standards Online Service (China Standards Press)
+    ".cets.org.cn",  # National carbon market information portal
+    ".cbeex.com.cn",  # China Beijing Green Exchange
+    ".energylabel.com.cn",  # China Energy Label portal
+    ".waterlabel.org.cn",  # Water efficiency label portal
+    ".cenews.com.cn",  # China Environment News
+    ".cdmfund.cn",  # China CDM Fund
+    ".acca21.org.cn",  # Administrative Centre for China's Agenda 21
+    ".ngd-fund.com",  # National Green Development Fund
 )
 
 # Official-looking portals that are useful for leads but should not be treated
