@@ -481,6 +481,7 @@ global_validation_rules:
         Energy labels for buildings: ELB
         Energy labels for products and appliances: ELP
         Energy labels for vehicles: ELV
+        Water efficiency labels: WEL
         Energy statistics and audit: ESA
         Sustainability information disclosure: SID
         Greenhouse gas emissions reporting: GRV
@@ -574,6 +575,7 @@ global_validation_rules:
         Energy and carbon review for investment projects: ECR
         Mandatory cleaner production audits: EAR
         Cleaner production audit: CPA
+        Building energy information disclosure: BEP
         Ship energy consumption reporting: SEC
   blank_values:
     allowed_when_unknown:
@@ -776,6 +778,7 @@ allowed_values:
       - Energy labels for buildings
       - Energy labels for products and appliances
       - Energy labels for vehicles
+      - Water efficiency labels
     Framework standards:
       - Target responsibility system
       - Enterprise energy management obligation
@@ -858,6 +861,7 @@ allowed_values:
       - Greenhouse gas emissions reporting
       - Green finance statistics
       - Ship energy consumption reporting
+      - Building energy information disclosure
     Capacity building and public awareness:
       - Industry guidance catalogue
       - Technical guidance and promotion

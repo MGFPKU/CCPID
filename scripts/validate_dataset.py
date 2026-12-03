@@ -122,6 +122,8 @@ VALUE_ALIASES = {
     "公共采购": "Public procurement",
     "绿色公共采购": "Green public procurement",
     "公共投资评估中的气候因素考量": "Climate considerations in public investment appraisal",
+    "水效标签": "Water efficiency labels",
+    "建筑节能信息公示": "Building energy information disclosure",
     "中国": "CHN",
     "国家": "national",
     "供给侧": "Supply-side",
