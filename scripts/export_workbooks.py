@@ -37,7 +37,7 @@ LANG_CONFIG = {
         "overview_sheet": "工具总览",
         "summary_sheet": "概览",
         "cover_sheet": "封面",
-        "approaches_headers": ["类别", "组别", "路径", "缩写", "定义", "排放部门", "减缓相关性", "工具数量", "IFCMA对应状态"],
+        "approaches_headers": ["类别", "组别", "路径", "缩写", "定义", "排放部门", "减缓相关性", "生效工具数量", "IFCMA对应状态"],
         "sheets": {
             "economic_instruments": "经济工具",
             "regulatory_instruments": "规制工具",
@@ -64,7 +64,7 @@ LANG_CONFIG = {
             "Definition",
             "Emission sector",
             "Mitigation relevance",
-            "Number of instruments",
+            "Active instruments",
             "IFCMA alignment status",
         ],
         "sheets": {
@@ -636,9 +636,8 @@ OVERVIEW_ROW_HEIGHTS = {
     'CHNPIVRDDI07S000': 156.75,
     'CHNPARSEAI01S000': 399.0,
     'CHNFRMECRI01S000': 85.5,
-    'CHNFRMEARI01S000': 57.0,
     'CHNFRMEIAI01S000': 71.25,
-    'CHNPARCPAI01S000': 399.0,
+    'CHNPARCPEI01S000': 399.0,
     'CHNREPSIDI01S000': 156.75,
     'CHNREPSIDI02S000': 71.25,
     'CHNREPGRVI01S000': 171.0,
@@ -689,7 +688,6 @@ OVERVIEW_ROW_HEIGHTS = {
     'CHNVIIVBRI05S000': 85.5,
     'CHNTRAGETI01S000': 71.25,
     'CHNTRADRMI01S000': 85.5,
-    'CHNSUBDRCI01S000': 71.25,
     'CHNADPTOUI01S000': 85.5,
     'CHNADPTPTI01S000': 71.25,
     'CHNADPRITI02S000': 71.25,
@@ -995,12 +993,14 @@ APPROACHES_IFCMA_LEGEND_CN = [
     "直接对应（Direct match）——IFCMA已有对应路径，运行机制和定义基本一致。",
     "细分路径（Disaggregated approach）——对IFCMA已有路径进一步细分。",
     "新增路径（Additional approach）——IFCMA参考分类中尚未单独列出的政策路径。",
+    "工具数量口径：仅统计现行生效工具；已终止工具已移入“已终止”页，不在本页统计。",
 ]
 APPROACHES_IFCMA_LEGEND_EN = [
     "IFCMA crosswalk status definitions:",
     "Direct match — an IFCMA counterpart approach exists with an essentially consistent operating mechanism and definition.",
     "Disaggregated approach — a further disaggregation of an existing IFCMA approach.",
     "Additional approach — a policy approach not yet separately listed in the IFCMA reference classification.",
+    "Instrument counts: instruments currently in force only; ended instruments are listed on the Ended sheet and not counted here.",
 ]
 IFCMA_STATUS_CN = {
     "Direct match": "直接对应",
@@ -1163,7 +1163,7 @@ def write_approaches_sheet(wb, lang: str, csv_data: list[tuple[list[str], list[d
             if en_name and cn_name:
                 cn_to_en[normalise_key(cn_name)] = en_name
 
-    for csv_headers, rows in csv_data:
+    def collect_rows(csv_headers, rows, counters):
         for row in rows:
             approach = get_field(row, csv_headers, "Approach", "路径")
             if not approach:
@@ -1176,7 +1176,15 @@ def write_approaches_sheet(wb, lang: str, csv_data: list[tuple[list[str], list[d
             if lang == "en" and key in cn_to_en:
                 approach = cn_to_en[key]
                 key = normalise_key(approach)
-            summary = summaries.setdefault(key, {"approach": approach, "sectors": [], "relevance": [], "ids": []})
+            counters.setdefault(key, {"approach": approach, "sectors": [], "relevance": [], "ids": []})
+            return key
+
+    for csv_headers, rows in csv_data:
+        for row in rows:
+            key = collect_rows(csv_headers, [row], summaries)
+            if key is None:
+                continue
+            summary = summaries[key]
             append_unique(summary["sectors"], get_field(row, csv_headers, "Emission sector", "排放部门"))
             append_unique(summary["relevance"], get_field(row, csv_headers, "Mitigation relevance", "减缓相关性"))
             append_unique(summary["ids"], get_field(row, csv_headers, "Policy Instrument ID", "政策工具ID"))
@@ -1242,7 +1250,7 @@ def write_approaches_sheet(wb, lang: str, csv_data: list[tuple[list[str], list[d
     for row in ws.iter_rows(min_row=2):
         for cell in row:
             cell.alignment = Alignment(wrap_text=True, vertical="top")
-    for index, width in enumerate([18, 22, 36, 14, 100, 28, 20, 24, 26], start=1):
+    for index, width in enumerate([18, 22, 36, 14, 100, 28, 20, 14, 26], start=1):
         ws.column_dimensions[get_column_letter(index)].width = width
     ws.freeze_panes = "A2"
 
@@ -1435,6 +1443,7 @@ ENDED_SHEET_COLUMNS = {
             "End year",
             "Instrument category",
             "Instrument group",
+            "Approach",
             "Emission sector",
             "Sub-sector",
             "Legal document",
@@ -1447,6 +1456,7 @@ ENDED_SHEET_COLUMNS = {
             "Start date",
             "End date",
             "Group",
+            "Approach",
             "Emission sector",
             "Sub-sector",
             "Legal document",
@@ -1469,6 +1479,7 @@ ENDED_SHEET_COLUMNS = {
             "结束年份",
             "工具类别",
             "工具组别",
+            "路径",
             "排放部门",
             "子行业",
             "法律文件名称",
@@ -1481,6 +1492,7 @@ ENDED_SHEET_COLUMNS = {
             "生效日期",
             "终止日期",
             "组别",
+            "路径",
             "排放部门",
             "子行业",
             "法律文件名称",
@@ -1526,7 +1538,7 @@ def write_ended_sheet(wb: Workbook, lang: str, outputs_dir: Path) -> None:
     # Preserve the curated rows kept in the template; clear everything below them
     last_curated = 1
     for row_idx in range(2, ws.max_row + 1):
-        if any(ws.cell(row=row_idx, column=col).value not in (None, "") for col in range(1, 12)):
+        if any(ws.cell(row=row_idx, column=col).value not in (None, "") for col in range(1, 13)):
             last_curated = row_idx
     if ws.max_row > last_curated:
         ws.delete_rows(last_curated + 1, ws.max_row - last_curated)
@@ -1563,6 +1575,7 @@ def write_ended_sheet(wb: Workbook, lang: str, outputs_dir: Path) -> None:
                     get_field(row, csv_headers, fields[7]),
                     get_field(row, csv_headers, fields[8]),
                     get_field(row, csv_headers, fields[9]),
+                    get_field(row, csv_headers, fields[10]),
                 ]
             )
 

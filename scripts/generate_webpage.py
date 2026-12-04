@@ -168,9 +168,10 @@ def load_rows(outputs_dir: Path, lang: str) -> dict[str, tuple[list[str], list[d
 
 
 def build_approaches(data: dict, lang: str) -> dict[str, dict]:
-    """One entry per distinct approach present in the CSVs, mirroring
+    """One entry per distinct approach present in the active CSVs, mirroring
     write_approaches_sheet: values are unioned across rows, category/group
-    come from the classification doc."""
+    come from the classification doc. Ended instruments and ended-only
+    approaches are excluded (they appear only on the Ended sheet)."""
     lookup = load_chinese_approaches() if lang == "cn" else load_english_approaches()
     summaries: dict[str, dict] = {}
 
@@ -187,7 +188,7 @@ def build_approaches(data: dict, lang: str) -> dict[str, dict]:
             if en_name and cn_name:
                 cn_to_en[normalise_key(cn_name)] = en_name
 
-    for _file_key, (headers, rows) in data.items():
+    def collect(headers, rows):
         for row in rows:
             approach = get_field(row, headers, "Approach", "路径")
             if not approach:
@@ -201,6 +202,9 @@ def build_approaches(data: dict, lang: str) -> dict[str, dict]:
             )
             append_unique(summary["sectors"], get_field(row, headers, "Emission sector", "排放部门"))
             append_unique(summary["relevance"], get_field(row, headers, "Mitigation relevance", "减缓相关性"))
+
+    for _file_key, (headers, rows) in data.items():
+        collect(headers, rows)
 
     for key, summary in summaries.items():
         cls = lookup.get(key, {})

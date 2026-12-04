@@ -200,7 +200,7 @@ _STRUCTURAL_TRANSLATIONS: dict[str, tuple[str, dict[str, str]]] = {
     "状态": ("Status", {"生效": "in force", "已终止": "ended", "已通过": "adopted", "计划实施": "scheduled", "不存在": "non-existent"}),
     "减缓相关性": ("Mitigation relevance", {"直接": "Direct", "间接": "Indirect", "不适用": "N/A"}),
     "管辖地名称": ("Jurisdiction name", {"N/A": "N/A"}),
-    "路径": ("Approach", {"单位产品能源消耗限额": "Energy intensity limit for industrial production", "能效标杆与基准管理": "Energy efficiency benchmark and baseline management", "产品和电器能效标签": "Energy labels for products and appliances", "建筑能效标签": "Energy labels for buildings", "车辆能效标签": "Energy labels for vehicles", "水效标签": "Water efficiency labels", "电器最低能源绩效标准（MEPS）": "Minimum Energy Performance Standards for Electric Appliances (MEPS)", "数据中心最低能源绩效标准（MEPS）": "Minimum Energy Performance Standards (MEPS) for data centres", "能源统计与审计": "Energy statistics and audit", "可持续信息披露": "Sustainability information disclosure", "建筑节能信息公示": "Building energy information disclosure", "温室气体排放报告": "Greenhouse gas emissions reporting", "绿色金融统计": "Green finance statistics", "金融机构环境绩效评价": "Financial institution environmental performance evaluation", "绿色金融治理框架": "Green finance governance framework", "产业指导目录": "Industry guidance catalogue", "可持续金融分类目录": "Sustainable finance taxonomy", "技术指导与推广": "Technical guidance and promotion", "能力建设计划": "Capacity building programme", "公众意识与行为引导": "Public awareness and behavioural guidance", "职业标准与技能开发": "Occupational standards and skills development", "教育体系建设": "Education system integration", "自愿性碳中和框架": "Voluntary carbon neutrality frameworks", "可持续金融产品标准与标识": "Sustainable finance product standards and labels", "自愿性认证标识": "Voluntary certification and labelling scheme", "自愿碳市场": "Voluntary carbon market", "自愿性信息披露": "Voluntary information disclosure", "自愿性回收目标": "Voluntary recycling target", "碳抵消信用": "Offset credits", "强制性清洁生产审核": "Mandatory cleaner production audits", "自愿性对标与认定计划": "Voluntary benchmarking and recognition schemes", "可再生能源直接供电规则": "Renewable electricity direct supply rules", "绿色电力市场规则": "Green electricity market rules", "非电力可再生能源消费配额": "Non-electric renewable energy consumption quotas", "港口船舶岸电要求": "Port ship shore power requirements", "能源计量要求": "Energy metering requirements", "建筑最低能源绩效标准（MEPS）": "Minimum Energy Performance Standards (MEPS) for buildings", "建筑围护结构热工性能标准": "Building envelope thermal performance standards", "建筑可再生能源系统配置要求": "Renewable energy system installation requirements for buildings", "环境影响评价": "Environmental impact assessment", "投资项目节能减排评价": "Energy and carbon review for investment projects", "公共机构能源绩效管理框架": "Energy performance management framework for public institutions", "电动机最低能源绩效标准（MEPS）": "Minimum Energy Performance Standards (MEPS) for electric motors", "公共资本投资支持": "Public capital investment support", "政府资助研发计划": "Government-funded R&D programmes", "可交易可再生能源证书/配额/RPS": "Tradable renewable electricity credits, quota or tradable performance standards", "气候绩效评估考核": "Climate performance assessment and evaluation", "政府投资基金": "Government investment fund", "央行绿色抵押品框架": "Central bank green collateral framework", "央行定向再贷款": "Central bank targeted relending", "贷款利息补贴": "Interest subsidy", "车辆报废补贴": "Vehicle scrappage subsidy", "自愿调峰能力与并网承诺": "Voluntary capacity provision and grid-connection commitments", "热泵和冷水机组最低能源绩效标准（MEPS）": "Minimum Energy Performance Standards (MEPS) for heat pumps and water chillers", "绿色公共采购": "Green public procurement", "公共投资评估中的气候因素考量": "Climate considerations in public investment appraisal"}),
+    "路径": ("Approach", {"单位产品能源消耗限额": "Energy intensity limit for industrial production", "能效标杆与基准管理": "Energy efficiency benchmark and baseline management", "产品和电器能效标签": "Energy labels for products and appliances", "建筑能效标签": "Energy labels for buildings", "车辆能效标签": "Energy labels for vehicles", "水效标签": "Water efficiency labels", "电器最低能源绩效标准（MEPS）": "Minimum Energy Performance Standards for Electric Appliances (MEPS)", "数据中心最低能源绩效标准（MEPS）": "Minimum Energy Performance Standards (MEPS) for data centres", "能源统计与审计": "Energy statistics and audit", "可持续信息披露": "Sustainability information disclosure", "建筑节能信息公示": "Building energy information disclosure", "温室气体排放报告": "Greenhouse gas emissions reporting", "绿色金融统计": "Green finance statistics", "金融机构环境绩效评价": "Financial institution environmental performance evaluation", "绿色金融治理框架": "Green finance governance framework", "产业指导目录": "Industry guidance catalogue", "可持续金融分类目录": "Sustainable finance taxonomy", "技术指导与推广": "Technical guidance and promotion", "能力建设计划": "Capacity building programme", "公众意识与行为引导": "Public awareness and behavioural guidance", "职业标准与技能开发": "Occupational standards and skills development", "教育体系建设": "Education system integration", "自愿性碳中和框架": "Voluntary carbon neutrality frameworks", "可持续金融产品标准与标识": "Sustainable finance product standards and labels", "自愿性认证标识": "Voluntary certification and labelling scheme", "自愿性信息披露": "Voluntary information disclosure", "自愿性回收目标": "Voluntary recycling target", "碳抵消信用": "Offset credits", "自愿性对标与认定计划": "Voluntary benchmarking and recognition schemes", "可再生能源直接供电规则": "Renewable electricity direct supply rules", "绿色电力市场规则": "Green electricity market rules", "非电力可再生能源消费配额": "Non-electric renewable energy consumption quotas", "港口船舶岸电要求": "Port ship shore power requirements", "能源计量要求": "Energy metering requirements", "建筑最低能源绩效标准（MEPS）": "Minimum Energy Performance Standards (MEPS) for buildings", "建筑围护结构热工性能标准": "Building envelope thermal performance standards", "建筑可再生能源系统配置要求": "Renewable energy system installation requirements for buildings", "环境影响评价": "Environmental impact assessment", "投资项目节能减排评价": "Energy and carbon review for investment projects", "公共机构能源绩效管理框架": "Energy performance management framework for public institutions", "电动机最低能源绩效标准（MEPS）": "Minimum Energy Performance Standards (MEPS) for electric motors", "公共资本投资支持": "Public capital investment support", "政府资助研发计划": "Government-funded R&D programmes", "可交易可再生能源证书/配额/RPS": "Tradable renewable electricity credits, quota or tradable performance standards", "气候绩效评估考核": "Climate performance assessment and evaluation", "政府投资基金": "Government investment fund", "央行绿色抵押品框架": "Central bank green collateral framework", "央行定向再贷款": "Central bank targeted relending", "贷款利息补贴": "Interest subsidy", "车辆报废补贴": "Vehicle scrappage subsidy", "自愿调峰能力与并网承诺": "Voluntary capacity provision and grid-connection commitments", "热泵和冷水机组最低能源绩效标准（MEPS）": "Minimum Energy Performance Standards (MEPS) for heat pumps and water chillers", "绿色公共采购": "Green public procurement", "公共投资评估中的气候因素考量": "Climate considerations in public investment appraisal"}),
     "受规制资产（状态）": ("Asset (Status)", {"新建": "New", "既有": "Existing", "新建；既有": "New; Existing", "N/A": "N/A"}),
     "减缓效果": ("Mitigation effect", {"正向": "Positive", "未知": "Unknown", "N/A": "N/A"}),
 }
@@ -2684,7 +2684,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
         "Requirement specification": "Provincial pricing authorities publish the enterprise categories and corresponding classifications within their jurisdiction based on national industrial policy. Grid companies apply the appropriate surcharge standards at the time of electricity billing. The surcharge revenue is accounted for separately by grid companies and handed over to the fiscal authority.",
         "Compliance calculation methodology I": "Provincial industry authorities classify enterprises into industrial policy categories based on national industrial policy and enterprise admission standards.",
         "Compliance calculation methodology II": "Grid companies apply the corresponding tariff surcharges at the time of electricity billing according to the enterprise categories and surcharge standards published by pricing authorities.",
-        "Economic sector": "C24; C23; D35",
+        "Economic sector": "D35",
         "GHGs affected": "CO2",
         "Mitigation effect": "Positive",
         "Mitigation co-benefits": "Pollution control; Energy security",
@@ -3899,7 +3899,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
         "Instrument / subscheme": "Instrument",
         "Group": "Framework standards",
         "Approach": "Energy and carbon review for investment projects",
-        "Emission sector": "Cross-sectoral",
+        "Emission sector": "Cross-sectoral; Industry",
         "Domestic instrument name": "固定资产投资项目节能及碳排放评估制度",
         "English instrument name": "Energy and Carbon Emission Assessment System for Fixed-Asset Investment Projects",
         "Policy Package": "Work Plan for Accelerating the Construction of the Carbon Emission Dual Control System (Guo Ban Fa [2024] No. 39)",
@@ -3920,7 +3920,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
         "Activity": "Energy conservation review; Carbon emission assessment; Completion acceptance; Supervision and inspection",
         "Activity (Details)": "The project entity prepares an energy conservation assessment report (with a carbon emission assessment section) before project commencement and submits it to the reviewing authority. The reviewing authority shall issue a review decision within 20 working days (extendable by 30 working days for complex cases). Before the project is put into operation, the entity must complete a completion acceptance check within 6 months; projects that fail the acceptance check may not be put into operation. If the project undergoes a material change in location, content, scale, energy efficiency level or carbon emission level, or if the comprehensive energy consumption or carbon emissions increase by 10% or more, the project must re-submit for review.",
         "Requirement specification": "Scope of application: fixed-asset investment projects with comprehensive energy consumption of 1,000 tce or more, or coal consumption of 1,000 tonnes or more. The energy conservation report must include a carbon emission assessment section. Review timeline: 20 working days (extendable by 30 working days). Completion acceptance must be completed within 6 months after the project is put into operation. Material changes in energy consumption or carbon emissions exceeding 10% require re-submission for review.",
-        "Economic sector": "O84",
+        "Economic sector": "O84; C19; C20; C21; C23; C24; C25; D35",
         "GHGs affected": "CO2",
         "Mitigation effect": "Positive",
         "Mitigation co-benefits": "Energy conservation; Energy security; Industrial development",
@@ -3928,8 +3928,8 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
         "Legal document": "https://www.gov.cn/gongbao/2025/issue_12246/202508/content_7038015.html",
         "Other weblinks": "https://www.ndrc.gov.cn/fzggw/jgsj/hzs/sjdt/201009/t20100921_1131153.html",
     },
-    "CHNPARCPAI01S000": {
-        "Policy Instrument ID": "CHNPARCPAI01S000",
+    "CHNPARCPEI01S000": {
+        "Policy Instrument ID": "CHNPARCPEI01S000",
         "Instrument / subscheme": "Instrument",
         "Group": "Public appraisal rules",
         "Approach": "Climate performance assessment and evaluation",
@@ -4109,7 +4109,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
     },
     "CHNPRFMEMI01S000": {
         "Approach": "Minimum Energy Performance Standards (MEPS) for electric motors",
-        "Emission sector": "Industry",
+        "Emission sector": "Industry; Buildings",
         "Sub-sector": "Electric motor manufacturing; General equipment manufacturing",
         "English instrument name": "Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades for Electric Motors",
         "Description": "GB 18613-2020 Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades for Electric Motors specifies the energy efficiency grades, minimum allowable values and test methods for three-phase asynchronous motors, single-phase asynchronous motors, and air conditioner fan motors. It replaced GB 18613-2012 and GB 25958-2010, was published on 29 May 2020 and took effect on 1 June 2021. Under the new standard, China's minimum energy efficiency standard for electric motors corresponds to IE3 level.",
@@ -4144,7 +4144,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
     },
     "CHNPRFMEMI02S000": {
         "Approach": "Minimum Energy Performance Standards (MEPS) for electric motors",
-        "Emission sector": "Industry",
+        "Emission sector": "Industry; Buildings",
         "Sub-sector": "Electric motor manufacturing; General equipment manufacturing",
         "English instrument name": "Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades for Permanent Magnet Synchronous Motors",
         "Description": "GB 30253-2024 Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades for Permanent Magnet Synchronous Motors specifies the energy efficiency grades, minimum allowable values and test methods for permanent magnet synchronous motors, replacing GB 30253-2013. Compared with the previous standard, the power range is extended to 0.55 kW–1,000 kW (at or below 1,140 V) and high-voltage motor requirements are added. This mandatory national standard took effect on 1 October 2025.",
@@ -4256,7 +4256,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
     },
     "CHNTECBFHI01S000": {
         "Approach": "Bans and phase-outs of fossil fuel heating systems",
-        "Emission sector": "Industry; Buildings",
+        "Emission sector": "Energy; Industry; Buildings",
         "Sub-sector": "Industrial heating; Building heating; District heating",
         "English instrument name": "Ban on New Coal-Fired Boilers and Phase-Out of Existing Units",
         "Description": "China has established a regulatory framework of 'ban new construction, accelerate phase-out, and promote clean alternatives' for coal-fired boilers. The framework is grounded in the Air Pollution Prevention and Control Law (revised 2015, effective 1 January 2016), the Action Plan for Continuous Improvement of Air Quality (State Council Document No. 24 of 2023), and the Action Plan for Green, Low-Carbon and High-Quality Development of Boilers (NDRC et al., 2023), which explicitly frames coal-fired boiler phase-out as a low-carbon development measure to support carbon peaking and carbon neutrality goals. The law prohibits new construction or expansion of decentralised coal-fired heating boilers in areas covered by district heating networks; county-level and above city built-up areas shall in principle no longer approve new coal-fired boilers of 35 steam tons per hour and below; key regions shall in principle no longer approve new coal-fired boilers except for district heating. Cities failing to meet PM2.5 standards shall substantially eliminate coal-fired boilers of 10 steam tons per hour and below by 2025, and key regions shall substantially eliminate those of 35 steam tons per hour and below.",
@@ -4318,7 +4318,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
     },
     "CHNTECBPPI01S000": {
         "Approach": "Bans and phase-outs of plastic products",
-        "Emission sector": "Industry",
+        "Emission sector": "Industry; Waste",
         "Sub-sector": "Plastic products manufacturing; Retail; Food service; Accommodation; Express delivery",
         "English instrument name": "Ban and Restrictions on Plastic Products",
         "Description": "China's plastic products ban and restriction system was established by the Opinions on Further Strengthening Plastic Pollution Control (Fa Gai Huan Zi [2020] No. 80, 16 January 2020). Following the approach of 'ban and restrict a batch, substitute and recycle a batch, and standardise a batch', the policy progressively prohibits and restricts the production, sale and use of specified plastic products across three time horizons: 2020, 2022 and 2025. Banned and restricted items include: by end-2020, nationwide prohibition on production and sale of ultra-thin plastic shopping bags (<0.025 mm), polyethylene agricultural film (<0.01 mm), single-use expanded polystyrene tableware, and single-use plastic cotton buds; by end-2020, nationwide prohibition on use of non-degradable single-use plastic straws in the food service sector and on non-degradable single-use plastic tableware for dine-in food service in built-up areas of prefecture-level and above cities; by end-2022, prohibition on sale of rinse-off cosmetic products containing plastic microbeads; by end-2025, nationwide prohibition on use of non-degradable plastic packaging bags, plastic tape and single-use plastic woven bags by postal and express delivery outlets. On 8 September 2021, the NDRC and MEE issued the 14th Five-Year Plan Action Plan for Plastic Pollution Control (Fa Gai Huan Zi [2021] No. 1298), further strengthening whole-chain governance. The 2020 revision of the Law on the Prevention and Control of Environmental Pollution by Solid Waste (effective 1 September 2020) enshrined the plastic products restrictions in statutory law. Mitigation relevance is indirect: by reducing production and consumption of petroleum-based plastics, the policy avoids upstream GHG emissions from fossil feedstock extraction and processing.",
@@ -4589,7 +4589,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
     },
     "CHNPRFMEEI02S000": {
         "Approach": "Minimum Energy Performance Standards for Electric Appliances (MEPS)",
-        "Emission sector": "Industry",
+        "Emission sector": "Energy",
         "Sub-sector": "Power transmission and distribution; Renewable energy generation",
         "English instrument name": "Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades for Power Transformers",
         "Description": "GB 20052-2024 Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades for Power Transformers is a mandatory national standard, published on 29 April 2024 and effective 1 February 2025, replacing GB 20052-2020. It applies to three-phase 10 kV voltage class, non-excitation tap-changing, rated frequency 50 Hz, rated capacity 30 kVA to 2 500 kVA oil-immersed distribution transformers and dry-type distribution transformers; 35 kV to 500 kV voltage class, rated capacity 3 150 kVA and above oil-immersed power transformers; and 6 kV to 35 kV/66 kV voltage class transformers for the renewable energy generation side (solar PV, wind power, energy storage). Excludes gas-filled transformers, tower-type transformers and nacelle transformers. Energy efficiency grades are classified into three levels (Grade 1 highest), with Grade 3 as the minimum allowable value i.e. the mandatory market access threshold.",
@@ -4707,7 +4707,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
     },
     "CHNPRFMEEI06S000": {
         "Approach": "Minimum Energy Performance Standards for Electric Appliances (MEPS)",
-        "Emission sector": "Industry",
+        "Emission sector": "Cross-sectoral",
         "Sub-sector": "Industrial pumps; Water supply and drainage",
         "English instrument name": "Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades for Submersible Motor-Pumps",
         "Description": "GB 32030-2022 Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades for Submersible Motor-Pumps is a mandatory national standard, published on 29 December 2022 and effective 1 January 2024, consolidating and replacing GB 32029-2015 (small submersible motor-pumps), GB 32030-2015 (submersible motor-pumps for wells) and GB 32031-2015 (sewage and waste submersible motor-pumps). It uniformly specifies energy efficiency grades, minimum allowable values and test methods for small submersible motor-pumps, medium and large submersible motor-pumps, sewage and waste submersible motor-pumps, submersible motor-pumps for wells, and mixed-flow submersible motor-pumps. Energy efficiency grades are classified into three levels (Grade 1 highest), with Grade 3 as the minimum allowable value i.e. the mandatory market access threshold.",
@@ -4793,7 +4793,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
     },
     "CHNPRFMEEI09S000": {
         "Approach": "Minimum Energy Performance Standards for Electric Appliances (MEPS)",
-        "Emission sector": "Buildings",
+        "Emission sector": "Energy; Industry; Buildings",
         "Sub-sector": "Industrial fans; Heating, ventilation and air conditioning",
         "English instrument name": "Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades for Fans",
         "Description": "GB 19761-2020 Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades for Fans is a mandatory national standard, published on 29 May 2020 and effective 1 June 2021, replacing GB 19761-2009. It applies to general-purpose centrifugal fans, general-purpose axial fans, centrifugal induced draft fans for industrial boilers, centrifugal fans for power station boilers, axial fans for power stations, centrifugal fans for HVAC, and forward-curved multi-blade centrifugal fans. Excludes duct-type fans for air conditioning, cabinet-type fans, centrifugal fans without volute casings and other special-structure fans. Energy efficiency grades are classified into three levels (Grade 1 highest), with Grade 3 as the minimum allowable value i.e. the mandatory market access threshold.",
@@ -5027,7 +5027,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
     },
     "CHNPRFMEEI17S000": {
         "Approach": "Minimum Energy Performance Standards for Electric Appliances (MEPS)",
-        "Emission sector": "Industry",
+        "Emission sector": "Waste",
         "Sub-sector": "Wastewater treatment equipment",
         "English instrument name": "Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades for Rotary Aerators in Wastewater Treatment",
         "Description": "GB 37483-2019 Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades for Rotary Aerators in Wastewater Treatment is a mandatory national standard, published on 4 April 2019 and effective 1 November 2020. It applies to rotary brush aerators, rotary disc aerators, vertical surface aerators and horizontal surface aerators for oxidation ditches in various wastewater treatment applications. Energy efficiency grades are classified into three levels (Grade 1 highest), with Grade 3 as the minimum allowable value i.e. the mandatory market access threshold.",
@@ -5055,7 +5055,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
     },
     "CHNPRFMEEI18S000": {
         "Approach": "Minimum Energy Performance Standards for Electric Appliances (MEPS)",
-        "Emission sector": "Industry",
+        "Emission sector": "Waste",
         "Sub-sector": "Wastewater treatment equipment",
         "English instrument name": "Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades for Submersible Push-Flow Mixers in Wastewater Treatment",
         "Description": "GB 37485-2019 Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades for Submersible Push-Flow Mixers in Wastewater Treatment is a mandatory national standard, published on 4 April 2019 and effective 1 November 2020. It applies to submersible push-flow mixers used in anaerobic, anoxic and aerobic zones and other process stages of wastewater treatment plants (stations). Energy efficiency grades are classified into three levels (Grade 1 highest), with Grade 3 as the minimum allowable value i.e. the mandatory market access threshold.",
@@ -5083,7 +5083,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
     },
     "CHNPRFMEEI19S000": {
         "Approach": "Minimum Energy Performance Standards for Electric Appliances (MEPS)",
-        "Emission sector": "Industry",
+        "Emission sector": "Cross-sectoral",
         "Sub-sector": "Industrial pumps; Petrochemical; Water supply and drainage",
         "English instrument name": "Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades for Centrifugal Pumps",
         "Description": "GB 19762-2025 Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades for Centrifugal Pumps is a mandatory national standard, published on 28 February 2025 and effective 1 March 2026, replacing GB 19762-2007 (clean-water centrifugal pumps) and GB 32284-2015 (petrochemical centrifugal pumps), achieving the first unification of energy efficiency standards for the two categories of centrifugal pumps. It applies to clean-water centrifugal pumps (single-stage single-suction, single-stage double-suction, multi-stage) and petrochemical centrifugal pumps with drive motor power 1 kW to 1 250 kW. Energy efficiency grades are classified into three levels (Grade 1 highest), with Grade 3 as the minimum allowable value i.e. the mandatory market access threshold.",
@@ -5113,7 +5113,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
     },
     "CHNPRFMEEI20S000": {
         "Approach": "Minimum Energy Performance Standards for Electric Appliances (MEPS)",
-        "Emission sector": "Industry",
+        "Emission sector": "Energy; Industry",
         "Sub-sector": "Industrial dust removal; Air pollution control",
         "English instrument name": "Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades for Dust Collectors",
         "Description": "GB 37484-2019 Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades for Dust Collectors is a mandatory national standard, published on 4 April 2019 and effective 1 November 2020. It applies to electrostatic precipitators and baghouse dust collectors used in coal-fired power plants, iron and steel, cement, chemical and other industries. Energy efficiency grades are classified into three levels (Grade 1 highest), with Grade 3 as the minimum allowable value i.e. the mandatory market access threshold.",
@@ -5141,7 +5141,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
     },
     "CHNPRFMEEI21S000": {
         "Approach": "Minimum Energy Performance Standards for Electric Appliances (MEPS)",
-        "Emission sector": "Industry",
+        "Emission sector": "Energy; Industry",
         "Sub-sector": "Hydrogen energy; Chemical equipment",
         "English instrument name": "Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades for Water Electrolysis Hydrogen Production Systems",
         "Description": "GB 32311-2015 Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades for Water Electrolysis Hydrogen Production Systems is a mandatory national standard, published on 10 December 2015 and effective 1 January 2017. It applies to industrial alkaline water electrolysis hydrogen production systems and proton exchange membrane (PEM) water electrolysis hydrogen production systems. Energy efficiency grades are classified into three levels (Grade 1 highest), with Grade 3 as the minimum allowable value i.e. the mandatory market access threshold.",
@@ -5287,7 +5287,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
     },
     "CHNPRFMEEI26S000": {
         "Approach": "Minimum Energy Performance Standards for Electric Appliances (MEPS)",
-        "Emission sector": "Industry",
+        "Emission sector": "Buildings; Industry",
         "Sub-sector": "Electronic equipment; Power electronics",
         "English instrument name": "Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades for Power Supplies",
         "Description": "GB 20943-2025 Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades for Power Supplies is a mandatory national standard, published on 24 January 2025 and effective 1 February 2027, replacing GB 20943-2013. It applies to external power supplies with rated output power not exceeding 250 W, as well as built-in power supplies (including PC built-in power supplies, server built-in power supplies, and industrial power supplies). The 2025 edition significantly expands the scope from external power supplies only to include built-in power supplies, adds the definition of “power factor”, and updates test methods. Energy efficiency grades are classified into three levels (Grade 1 highest), with Grade 3 as the minimum allowable value i.e. the mandatory market access threshold.",
@@ -5347,7 +5347,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
     },
     "CHNPRFMEEI28S000": {
         "Approach": "Minimum Energy Performance Standards for Electric Appliances (MEPS)",
-        "Emission sector": "Industry",
+        "Emission sector": "Transport",
         "Sub-sector": "Electric vehicle charging infrastructure; Power electronics",
         "English instrument name": "Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades for Electric Vehicle Supply Equipment",
         "Description": "GB 46519-2025 Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades for Electric Vehicle Supply Equipment is a mandatory national standard, published on 5 October 2025 and effective 1 November 2026. It applies to AC charging piles, DC chargers and wireless charging equipment with rated voltage not exceeding 1 000 V AC or 1 500 V DC. Energy efficiency grades are classified into three levels (Grade 1 highest), with Grade 3 as the minimum allowable value i.e. the mandatory market access threshold.",
@@ -5375,7 +5375,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
     },
     "CHNPRFMEEI29S000": {
         "Approach": "Minimum Energy Performance Standards for Electric Appliances (MEPS)",
-        "Emission sector": "Industry",
+        "Emission sector": "Energy",
         "Sub-sector": "Solar photovoltaic",
         "English instrument name": "Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades for Crystalline Silicon Photovoltaic Modules and Inverters",
         "Description": "GB 47834-2026 Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades for Crystalline Silicon Photovoltaic Modules and Inverters is a mandatory national standard, published on 27 June 2026 and effective 1 January 2027. This is the first mandatory national standard to include PV modules in energy efficiency assessment. It applies to ground-mounted n-type crystalline silicon PV modules (including TOPCon, HJT and BC technology routes) and PV grid-connected inverters (centralised, string and integrated pre-assembled PV inverter unit types). It does not apply to BIPV modules, consumer PV modules, perovskite/crystalline silicon tandem modules, silver-free electrode modules, grid-forming PV grid-connected inverters, inverters of 20 kW and below, or string inverters above 500 kW. Energy efficiency grades are classified into three levels (Grade 1 highest), with Grade 3 as the minimum allowable value i.e. the mandatory market access threshold. Together with GB 47835-2026 and GB 29447-2026, this standard forms the mandatory energy consumption and energy efficiency standards framework for the PV industry.",
@@ -5406,7 +5406,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
     },
     "CHNPRFMELI01S000": {
         "Approach": "Minimum Energy Performance Standards (MEPS) for lighting systems",
-        "Emission sector": "Industry",
+        "Emission sector": "Buildings",
         "Sub-sector": "Fluorescent lamp products for general lighting",
         "English instrument name": "Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades of Fluorescent Lamps for General Lighting",
         "Description": "GB 19044-2022 Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades of Fluorescent Lamps for General Lighting is a mandatory national standard, published on 29 December 2022 and effective 1 January 2024, replacing GB 19044-2013. It applies to fluorescent lamps for general lighting, including self-ballasted fluorescent lamps, double-capped fluorescent lamps, single-capped fluorescent lamps, electrodeless fluorescent lamps and self-ballasted electrodeless fluorescent lamps. Energy efficiency grades are classified into three levels (Grade 1 highest), with Grade 3 as the minimum allowable value i.e. the mandatory market access threshold.",
@@ -5436,7 +5436,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
     },
     "CHNPRFMELI02S000": {
         "Approach": "Minimum Energy Performance Standards (MEPS) for lighting systems",
-        "Emission sector": "Buildings; Industry",
+        "Emission sector": "Buildings; Industry; Transport",
         "Sub-sector": "Ballasts for gas discharge lamps for general lighting",
         "English instrument name": "Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades of Ballasts for Gas Discharge Lamps for General Lighting",
         "Description": "GB 17896-2022 Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades of Ballasts for Gas Discharge Lamps for General Lighting is a mandatory national standard, published on 29 December 2022 and effective 1 January 2024, replacing GB 17896-2012. It applies to ballasts for fluorescent lamps, electrodeless fluorescent lamps, metal-halide lamps and high-pressure sodium lamps, supplied by power source with rated voltage 220 V and frequency 50 Hz. For ballasts previously covered by GB 29143-2012, GB 20053-2015 and GB 19574-2004, energy efficiency grades and minimum allowable values are set.",
@@ -5466,7 +5466,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
     },
     "CHNPRFMELI03S000": {
         "Approach": "Minimum Energy Performance Standards (MEPS) for lighting systems",
-        "Emission sector": "Industry",
+        "Emission sector": "Buildings",
         "Sub-sector": "LED flat panel luminaire products for general lighting",
         "English instrument name": "Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades of LED Flat Panel Luminaires for General Lighting",
         "Description": "GB 38450-2019 Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades of LED Flat Panel Luminaires for General Lighting is a mandatory national standard, published on 31 December 2019 and effective 1 January 2021. It applies to LED flat panel luminaires for general lighting with LED as the light source, rated voltage 220 V, frequency 50 Hz, and thickness not exceeding 85 mm, where the LED light source and control gear are integrated and the overall thickness does not exceed the luminaire housing depth. Excludes luminaires with ventilation/air-purifying functions, dimming/colour-tuning smart control features, or colour-pattern/decorative films on the exterior.",
@@ -5584,7 +5584,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
     },
     "CHNPRFMELI07S000": {
         "Approach": "Minimum Energy Performance Standards (MEPS) for lighting systems",
-        "Emission sector": "Industry",
+        "Emission sector": "Buildings",
         "Sub-sector": "Tungsten halogen lamp products for general lighting",
         "English instrument name": "Minimum Allowable Values of Energy Efficiency and Evaluating Values of Energy Conservation of Tungsten Halogen Lamps for General Lighting",
         "Description": "GB 31276-2014 Minimum Allowable Values of Energy Efficiency and Evaluating Values of Energy Conservation of Tungsten Halogen Lamps for General Lighting is a mandatory national standard, published on 10 October 2014 and effective 1 September 2015. It applies to tungsten halogen lamps for general lighting, setting the minimum allowable energy efficiency values and the evaluating values of energy conservation.",
@@ -5612,7 +5612,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
     },
     "CHNPRFMELI08S000": {
         "Approach": "Minimum Energy Performance Standards (MEPS) for lighting systems",
-        "Emission sector": "Transport",
+        "Emission sector": "Transport; Buildings; Industry",
         "Sub-sector": "Road and outdoor lighting",
         "English instrument name": "Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades for High-Pressure Sodium Vapour Lamps",
         "Description": "GB 19573-2004 Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades for High-Pressure Sodium Vapour Lamps is a mandatory national standard, published on 5 August 2004 and effective 1 February 2005. It applies to high-pressure sodium vapour lamp products, setting the minimum allowable energy efficiency values and classifying the energy efficiency grades. Energy efficiency grades are classified into three levels (Grade 1 highest), with Grade 3 as the minimum allowable value i.e. the mandatory market access threshold.",
@@ -5965,7 +5965,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
         "Compliance enforcement": "Compliance requirements; Testing",
         "Compliance enforcement details": "For production, import or sale of petroleum industry heater products not conforming to the mandatory energy efficiency standard, market regulatory authorities shall order cessation of production, import and sale, confiscate illegal gains and impose fines; where the circumstances are serious, the business licence shall be revoked.",
         "Approach": "Minimum Energy Performance Standards (MEPS) for industrial thermal equipment",
-        "Emission sector": "Industry",
+        "Emission sector": "Energy; Industry",
         "Sub-sector": "Petroleum industry heating",
         "English instrument name": "Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades for Heaters of the Petroleum Industry",
         "Description": "GB 24848-2010 Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades for Heaters of the Petroleum Industry is a mandatory national standard, published on 30 June 2010 and effective 1 December 2010. It applies to heaters used in onshore oil and gas fields and long-distance pipelines at altitudes up to 3,500 m, using gas or liquid (oil) energy as fuel with a rated heat load in the range of 40 kW to 12,000 kW. It does not apply to heaters using solid energy as fuel. Energy efficiency grades are classified into three levels (Grade 1 highest), with Grade 3 as the minimum allowable value i.e. the mandatory market access threshold.",
@@ -6021,7 +6021,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
         "Compliance enforcement": "Compliance requirements; Testing",
         "Compliance enforcement details": "For production, import or sale of commercial refrigerating appliance products not conforming to the mandatory energy efficiency standard, market regulatory authorities shall order cessation of production, import and sale, confiscate illegal gains and impose fines; where the circumstances are serious, the business licence shall be revoked.",
         "Approach": "Minimum Energy Performance Standards (MEPS) for refrigeration equipment",
-        "Emission sector": "Buildings; Industry",
+        "Emission sector": "Buildings; Industry; Transport",
         "Sub-sector": "Commercial refrigeration; Food retail",
         "English instrument name": "Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades for Commercial Refrigerating Appliances",
         "Description": "GB 26920-2024 Minimum Allowable Values of Energy Efficiency and Energy Efficiency Grades for Commercial Refrigerating Appliances is a mandatory national standard, published on 29 September 2024 and effective 1 April 2026, consolidating and replacing GB 26920.1-2011, GB 26920.2-2015 and GB 26920.3-2019. It applies to commercial refrigerated cabinets (remote/self-contained refrigerated display cabinets, ice cream freezers, beverage refrigerated display cabinets, solid-door commercial refrigerated cabinets such as kitchen refrigerators and refrigerated worktables), self-contained mechanical refrigerating automatic vending machines, commercial ice makers (daily ice output 10 kg–2,000 kg), soft ice cream machines, mechanical refrigerating containers, road/rail refrigerated vehicles and mobile cold stores. It does not apply to non-vapour compression refrigeration equipment, ambient-temperature vending machines, aviation refrigerating containers, etc. Energy efficiency grades are classified into three levels (Grade 1 highest), with Grade 3 as the minimum allowable value i.e. the mandatory market access threshold. The energy efficiency thresholds have been substantially tightened, with an estimated elimination rate exceeding 35% for solid-door refrigerated cabinets and 25% for freezers.",
@@ -6367,7 +6367,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
     },
     "CHNPRFEILI20S000": {
         "Approach": "Energy intensity limit for industrial production",
-        "Emission sector": "Industry",
+        "Emission sector": "Energy; Industry",
         "Sub-sector": "Coal chemicals",
         "English instrument name": "Norm of Energy Consumption per Unit Production of Coal-Based Activated Carbon and Semi-Coke",
         "Description": "GB 29995-2024 Norm of Energy Consumption per Unit Production of Coal-Based Activated Carbon and Semi-Coke is a mandatory national standard, published on 29 April 2024 and effective 1 May 2025, consolidating and replacing GB 29994-2013, GB 29995-2013 and GB 29996-2013. It applies to the calculation and assessment of energy consumption per unit production, and the energy consumption control of new, expansion and renovation projects for coal-based activated carbon and semi-coke producers. Energy intensity limits are classified into three grades (Grade 1 is the most stringent), with Grade 3 as the minimum limit (mandatory for existing firms), Grade 2 as the access limit (mandatory for new, expansion and renovation projects), and Grade 1 as the advanced benchmark. Compared with the 2013 editions, the scope of application and the statistical scope and calculation method for energy consumption were amended, and the chapter on energy conservation technology and management measures was deleted.",
@@ -6547,7 +6547,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
     },
     "CHNPRFEILI26S000": {
         "Approach": "Energy intensity limit for industrial production",
-        "Emission sector": "Industry",
+        "Emission sector": "Energy; Industry",
         "Sub-sector": "Petroleum refining; Chemicals",
         "English instrument name": "Norm of Energy Consumption per Unit Production of Refining and Chemical Industry",
         "Description": "GB 30251-2024 Norm of Energy Consumption per Unit Production of Refining and Chemical Industry is a mandatory national standard, published on 29 April 2024 and effective 1 May 2025, consolidating and replacing GB 30251-2013, GB 30250-2013, GB 31533-2015, GB 31534-2015, GB 31826-2015 and GB 32053-2015. It applies to the calculation and assessment of energy consumption per unit production, and the energy consumption control of new, expansion and renovation projects for petroleum refining, ethylene, polypropylene, styrene, purified terephthalic acid (PTA), para-xylene (PX), propylene oxide and phthalic anhydride. Energy intensity limits are classified into three grades (Grade 1 is the most stringent), with Grade 3 as the minimum limit (mandatory for existing firms), Grade 2 as the access limit (mandatory for new, expansion and renovation projects), and Grade 1 as the advanced benchmark. This is the first standard to consolidate energy intensity limits for refining and major petrochemical products into a single standard covering the entire refining and chemical industrial chain.",
@@ -6997,7 +6997,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
     },
     "CHNPRFEILI41S000": {
         "Approach": "Energy intensity limit for industrial production",
-        "Emission sector": "Industry",
+        "Emission sector": "Transport",
         "Sub-sector": "Port operations",
         "English instrument name": "Norm of Energy Consumption per Unit Throughput of Terminal Operations",
         "Description": "GB 31823-2021 Norm of Energy Consumption per Unit Throughput of Terminal Operations is a mandatory national standard, published on 11 October 2021 and effective 1 November 2022, replacing GB 31823-2015 and GB 31827-2015. It applies to the calculation and assessment of energy consumption per unit throughput, and the energy consumption control of new, expansion and renovation projects for specialised container terminals (excluding automated container terminals), dry bulk (coal, ore) terminals and crude oil terminals (excluding supporting storage areas). Energy intensity limits are classified into three grades (Grade 1 is the most stringent), with Grade 3 as the minimum limit (mandatory for existing terminals), Grade 2 as the access limit (mandatory for new, expansion and renovation terminals), and Grade 1 as the advanced benchmark. Compared with the 2015 editions, energy intensity limits for crude oil terminals were newly added and the advanced/access/minimum value system was replaced with the Grade 1/2/3 energy intensity limit grade system.",
@@ -8183,7 +8183,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
         "Objective": "Energy efficiency; Energy security",
         "Administrating authorities": "National Development and Reform Commission; State Council; provincial people's governments",
         "Agent": "Firms; Governments",
-        "Agent (Detail)": "Provincial, autonomous region and directly-administered municipal people's governments bear overall responsibility for energy consumption volume and intensity control within their administrative areas; key energy-consuming entities whose annual comprehensive energy consumption reaches the prescribed threshold must fulfil energy conservation target responsibilities. The target assessment of provincial governments is the core obligation; the energy-saving target responsibilities of key energy-consuming units are the transmission of the system's obligations to enterprises. The government-side assessment is linked with the Comprehensive Performance Assessment for Carbon Peaking and Carbon Neutrality (CHNPARCPAI01S000).",
+        "Agent (Detail)": "Provincial, autonomous region and directly-administered municipal people's governments bear overall responsibility for energy consumption volume and intensity control within their administrative areas; key energy-consuming entities whose annual comprehensive energy consumption reaches the prescribed threshold must fulfil energy conservation target responsibilities. The target assessment of provincial governments is the core obligation; the energy-saving target responsibilities of key energy-consuming units are the transmission of the system's obligations to enterprises. The government-side assessment is linked with the Comprehensive Performance Assessment for Carbon Peaking and Carbon Neutrality (CHNPARCPEI01S000).",
         "Activity": "Consumption (use, ownership or capital formation)",
         "Activity (Details)": "Consumption of fossil and non-fossil energy. Provincial governments must keep total energy consumption and intensity within the targets assigned by the state; key energy-consuming entities must keep energy consumption within their verified volume and intensity allowances. New energy-intensive projects must pass energy conservation review to ensure compliance with regional energy consumption volume and intensity control requirements.",
         "Intensity (Value)": "Binding targets, set by Five-Year Plan period",
@@ -8210,11 +8210,11 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
         "Sub-sector": "N/A",
         "English instrument name": "Central Enterprise Energy Conservation and Environmental Protection Supervision and Management System",
         "Policy Package": "N/A",
-        "Description": "The central enterprise energy conservation and environmental protection supervision and management system is a governance institution through which SASAC exercises classified supervision over the central enterprises under its ownership on energy conservation and ecological environmental protection. The system classifies central enterprises into three tiers based on industry sector, annual energy consumption and major pollutant emission levels, applies dynamic classified supervision, and covers green and low-carbon development, carbon peak and carbon neutrality, pollution prevention and control, statistical monitoring and reporting, and environmental emergency management. Assessment results are incorporated into the business performance evaluation system for central enterprise leaders.",
+        "Description": "The central enterprise energy conservation and environmental protection supervision and management system is a governance institution through which SASAC exercises classified supervision over the central enterprises under its ownership on energy conservation and ecological environmental protection. The system classifies central enterprises into three tiers based on industry sector, annual energy consumption and major pollutant emission levels, applies dynamic classified supervision, and covers green and low-carbon development, carbon peak and carbon neutrality, pollution prevention and control, statistical monitoring and reporting, and environmental emergency management. Assessment results are incorporated into the business performance evaluation system for central enterprise leaders. The system also establishes a target responsibility mechanism: central enterprises propose energy conservation and ecological environmental protection assessment indicator recommendations for their term of office, SASAC reviews them and fixes them in the term business performance responsibility letter for enterprise leaders (Articles 41 and 42), the targets are decomposed and implemented level by level within the enterprise (Article 45), annual and term-based dual assessment is applied (Article 39), and assessment results are incorporated into the business performance evaluation of central enterprise leaders (Article 43), forming a complete chain of target setting – decomposition – monitoring and assessment – evaluation and accountability.",
         "Objective": "Climate change mitigation; Energy efficiency; Pollution control",
         "Administrating authorities": "State-owned Assets Supervision and Administration Commission of the State Council",
         "Agent": "Firms",
-        "Agent (Detail)": "Central enterprises in which SASAC performs investor duties are the regulated entities. Central enterprises must establish leadership bodies and supervision and management structures for energy conservation and ecological environmental protection, and implement Party–government co-accountability and dual responsibility. SASAC classifies central enterprises into three tiers based on industry sector, energy consumption and emission levels and applies dynamic classified supervision.",
+        "Agent (Detail)": "Central enterprises in which SASAC performs investor duties are the regulated entities. Central enterprises must establish leadership bodies and supervision and management structures for energy conservation and ecological environmental protection, and implement Party–government co-accountability and dual responsibility. SASAC classifies central enterprises into three tiers based on industry sector, energy consumption and emission levels and applies dynamic classified supervision. Central enterprises propose energy conservation and ecological environmental protection assessment indicator recommendations, which SASAC reviews and incorporates into the term business performance responsibility letter for enterprise leaders and decomposes level by level within the enterprise (Articles 41, 42 and 45).",
         "Activity": "Production, generation or conversion; Consumption (use, ownership or capital formation)",
         "Activity (Details)": "Energy consumption, greenhouse gas emissions and major pollutant emissions from central enterprises in sectors including oil and petrochemicals, steel, non-ferrous metals, electric power, chemicals, coal, building materials, transport and construction. Tier I enterprises (annual energy consumption ≥200,000 tce or pollutant emissions in the top third of central enterprises) and Tier II enterprises (annual energy consumption ≥100,000 tce) submit statistical reports quarterly; Tier III enterprises submit annually. All enterprises must submit annual summary and analysis reports, formulate carbon peak and carbon neutrality plans, and establish carbon emission statistical accounting systems.",
         "Intensity (Value)": "Three-tier classified management, dynamically adjusted",
@@ -8241,7 +8241,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
         "Sub-sector": "N/A",
         "English instrument name": "Key Energy-Consuming Unit Energy Conservation Management System",
         "Policy Package": "N/A",
-        "Description": "The key energy-consuming unit energy conservation management system is a regulatory institution that requires entities whose annual comprehensive energy consumption reaches prescribed thresholds to establish internal energy conservation management infrastructure and fulfil ongoing compliance obligations. The system requires key energy-consuming units to designate energy management posts, establish energy management systems, equip energy metering instruments, conduct energy audits, submit energy utilisation status reports and build online energy consumption monitoring systems, backed by administrative penalties for non-compliance.",
+        "Description": "The key energy-consuming unit energy conservation management system is a regulatory institution that requires entities whose annual comprehensive energy consumption reaches prescribed thresholds to establish internal energy conservation management infrastructure and fulfil ongoing compliance obligations. The system requires key energy-consuming units to designate energy management posts, establish energy management systems, equip energy metering instruments, conduct energy audits, submit energy utilisation status reports and build online energy consumption monitoring systems, backed by administrative penalties for non-compliance. Among these, the information obligations of energy utilisation status reporting and energy auditing are recorded separately under the information instrument CHNREPESAI02S000 (Energy Utilization Status Reporting and Energy Audit Requirements for Key Energy-Consuming Units); metering infrastructure and data quality rules for the equipping of energy metering instruments are recorded separately under the Energy metering requirements instrument (CHNFRMEMRI01S000, GB 17167-2025 General rules for equipping and managing energy measuring instruments of energy-using organizations); this instrument records the internal energy management system and ongoing compliance obligations.",
         "Objective": "Energy efficiency; Energy security",
         "Administrating authorities": "National Development and Reform Commission; provincial people's governments",
         "Agent": "Firms",
@@ -8384,7 +8384,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
         "Objective": "Climate change mitigation",
         "Administrating authorities": "National Development and Reform Commission; State Council; provincial people's governments",
         "Agent": "Firms; Governments",
-        "Agent (Detail)": "Provincial, autonomous region and directly-administered municipal people's governments bear overall responsibility for carbon emission volume and intensity control within their administrative areas; key emitting entities whose annual greenhouse gas emissions reach the prescribed threshold must fulfil carbon emission control target responsibilities. The target assessment of provincial governments is the core obligation; the carbon emission control target responsibilities of key emission units are the transmission of the system's obligations to enterprises. The government-side assessment is linked with the Comprehensive Performance Assessment for Carbon Peaking and Carbon Neutrality (CHNPARCPAI01S000).",
+        "Agent (Detail)": "Provincial, autonomous region and directly-administered municipal people's governments bear overall responsibility for carbon emission volume and intensity control within their administrative areas; key emitting entities whose annual greenhouse gas emissions reach the prescribed threshold must fulfil carbon emission control target responsibilities. The target assessment of provincial governments is the core obligation; the carbon emission control target responsibilities of key emission units are the transmission of the system's obligations to enterprises. The government-side assessment is linked with the Comprehensive Performance Assessment for Carbon Peaking and Carbon Neutrality (CHNPARCPEI01S000).",
         "Activity": "Production, generation or conversion",
         "Activity (Details)": "Fossil fuel combustion, industrial processes and other greenhouse gas emitting activities. Provincial governments must keep total carbon emissions and intensity within the targets assigned by the state. The carbon emission dual control system implements carbon emission budget management: carbon emission indicators are incorporated into national economic and social development plans, and flexible management is achieved through carbon reduction projects and carbon sink trading.",
         "Intensity (Value)": "Binding targets, set by Five-Year Plan period",
@@ -8889,7 +8889,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
     },
     "CHNFRMPDPI01S000": {
         "Approach": "Pollution discharge permitting",
-        "Emission sector": "Industry",
+        "Emission sector": "Energy; Industry",
         "Sub-sector": "Thermal power; Steel; Cement; Petrochemical; Chemical; Paper; Textile dyeing",
         "English instrument name": "Pollution Discharge Permit Management System",
         "Description": "The Pollution Discharge Permit Management System is a national core environmental regulatory framework implementing 'one-permit' management of stationary pollution sources. The system was established by the General Office of the State Council's Notice on Issuing the Implementation Plan for the Pollution Discharge Permit System (Guobanfa [2016] No. 81, 10 November 2016). It requires building the pollution discharge permit into the core instrument for the environmental management of stationary pollution sources, implementing 'one permit per enterprise' and integrating environmental impact assessment, total quantity control, pollution discharge rights trading, environmental enforcement, and other environmental management instruments into the pollution discharge permit. On 24 January 2021, the Regulation on the Administration of Pollution Discharge Permits (State Council Order No. 736) was formally promulgated (effective from 1 March 2021), elevating the reform outcomes into an administrative regulation. The pollution discharge permit specifies, for each discharge outlet, the types, concentration, and total quantity limits of pollutants, a self-monitoring plan, and record-keeping and environmental management ledger requirements. Enterprises must discharge pollutants in accordance with the permit, conduct self-monitoring, maintain ledgers, and submit periodic reports. By end-2025, approximately 500,000 stationary pollution sources nationwide had been incorporated into pollution discharge permit management (approximately 100,000 under key management and approximately 400,000 under simplified management), achieving full coverage of stationary pollution source permitting. The system indirectly constrains greenhouse gas emissions by regulating industrial discharge behaviour.",
@@ -11471,7 +11471,7 @@ ROW_TRANSLATIONS: dict[str, dict[str, str]] = {
         "Instrument / subscheme": "Instrument",
         "Group": "Performance standards",
         "Approach": "Methane emission standards",
-        "Emission sector": "Industry",
+        "Emission sector": "Energy",
         "Sub-sector": "Coal mining (coal mine methane)",
         "Domestic instrument name": "煤层气（煤矿瓦斯）排放标准",
         "English instrument name": "Coal mine methane emission standard",
@@ -12296,7 +12296,7 @@ _ECON_REVIEW_NEW = {
     },
     "CHNTAXVATI05S001": {
         "Policy Instrument ID": "CHNTAXVATI05S001",
-        "Instrument / subscheme": "Sub-scheme",
+        "Instrument / subscheme": "Subscheme",
         "Group": "Taxes",
         "Approach": "VAT incentive",
         "Emission sector": "Energy",
@@ -12340,7 +12340,7 @@ _ECON_REVIEW_NEW = {
     },
     "CHNTAXVATI05S002": {
         "Policy Instrument ID": "CHNTAXVATI05S002",
-        "Instrument / subscheme": "Sub-scheme",
+        "Instrument / subscheme": "Subscheme",
         "Group": "Taxes",
         "Approach": "VAT incentive",
         "Emission sector": "Energy",
@@ -13630,7 +13630,7 @@ def main() -> int:
 # of existing Government I&C rows so that protected-mode regeneration and --force
 # runs both reproduce the adjudicated values.
 _GIC_REVIEW_EXISTING: dict[str, dict[str, str]] = {
-    "CHNPARCPAI01S000": {
+    "CHNPARCPEI01S000": {
         "Description": "A comprehensive performance assessment and evaluation system for the progress of carbon peaking and carbon neutrality work and the attainment of targets and tasks in each province (autonomous region, municipality directly under the central government). The system sets 5 core indicators — total carbon emissions, carbon emission intensity reduction, coal consumption reduction, oil consumption reduction, and non-fossil energy share — and 9 supporting indicators — energy consumption per unit of GDP reduction, energy consumption and carbon emission per unit of value added of industrial enterprises above designated size reduction, green and low-carbon transition of urban and rural construction, green and low-carbon transition of transport, carbon emission intensity reduction in public buildings, carbon market construction and enterprise emission control, forest coverage and carbon sink, and others. Assessment results are classified into three tiers: excellent, satisfactory and unsatisfactory, serving as important reference for comprehensive performance assessment, selection and appointment, supervision and accountability of leadership teams and leading cadres, with same-responsibility accountability for Party and government. Any failure to meet a single core indicator, or failure on 3 or more supporting indicators, results in an unsatisfactory rating.",
     },
     "CHNPAREPMI01S000": {
@@ -14452,7 +14452,7 @@ _INFO_REVIEW_NEW.update({
 })
 
 _INFO_REVIEW_EXISTING.setdefault("CHNFRMEEMI01S000", {}).update(
-    {"Description": 'The key energy-consuming unit energy conservation management system is a regulatory institution that requires entities whose annual comprehensive energy consumption reaches prescribed thresholds to establish internal energy conservation management infrastructure and fulfil ongoing compliance obligations. The system requires key energy-consuming units to designate energy management posts, establish energy management systems, equip energy metering instruments, conduct energy audits, submit energy utilisation status reports and build online energy consumption monitoring systems, backed by administrative penalties for non-compliance. Among these, the information obligations of energy utilisation status reporting and energy auditing are recorded separately under the information instrument CHNREPESAI02S000 (Energy Utilization Status Reporting and Energy Audit Requirements for Key Energy-Consuming Units); this instrument records the energy management obligations.'}
+    {"Description": 'The key energy-consuming unit energy conservation management system is a regulatory institution that requires entities whose annual comprehensive energy consumption reaches prescribed thresholds to establish internal energy conservation management infrastructure and fulfil ongoing compliance obligations. The system requires key energy-consuming units to designate energy management posts, establish energy management systems, equip energy metering instruments, conduct energy audits, submit energy utilisation status reports and build online energy consumption monitoring systems, backed by administrative penalties for non-compliance. Among these, the information obligations of energy utilisation status reporting and energy auditing are recorded separately under the information instrument CHNREPESAI02S000 (Energy Utilization Status Reporting and Energy Audit Requirements for Key Energy-Consuming Units); metering infrastructure and data quality rules for the equipping of energy metering instruments are recorded separately under the Energy metering requirements instrument (CHNFRMEMRI01S000, GB 17167-2025 General rules for equipping and managing energy measuring instruments of energy-using organizations); this instrument records the internal energy management system and ongoing compliance obligations.'}
 )
 
 for _iid, _overrides in _INFO_REVIEW_EXISTING.items():
@@ -14609,7 +14609,7 @@ _VOLUNTARY_REVIEW_NEW = {
     },
     'CHNVIIVIDI01S001': {
         'Policy Instrument ID': 'CHNVIIVIDI01S001',
-        'Instrument / subscheme': 'Sub-scheme',
+        'Instrument / subscheme': 'Subscheme',
         'Group': 'Voluntary information instruments',
         'Approach': 'Voluntary information disclosure',
         'Emission sector': 'Cross-sectoral',
@@ -14659,7 +14659,7 @@ _VOLUNTARY_REVIEW_NEW = {
     },
     'CHNVIIVBRI01S001': {
         'Policy Instrument ID': 'CHNVIIVBRI01S001',
-        'Instrument / subscheme': 'Sub-scheme',
+        'Instrument / subscheme': 'Subscheme',
         'Group': 'Voluntary information instruments',
         'Approach': 'Voluntary benchmarking and recognition schemes',
         'Emission sector': 'Industry',
@@ -14709,7 +14709,7 @@ _VOLUNTARY_REVIEW_NEW = {
     },
     'CHNVIIVBRI01S002': {
         'Policy Instrument ID': 'CHNVIIVBRI01S002',
-        'Instrument / subscheme': 'Sub-scheme',
+        'Instrument / subscheme': 'Subscheme',
         'Group': 'Voluntary information instruments',
         'Approach': 'Voluntary benchmarking and recognition schemes',
         'Emission sector': 'Industry',

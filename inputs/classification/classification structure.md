@@ -25,6 +25,19 @@ MEPS for air purifier"
 7. Do not automatically include all green policies. Inclusion requires a credible GHG-affecting pathway; where the mitigation pathway is distant or unverified, keep the record but mark it for verification (needs_human_review) rather than assuming a mitigation effect.
 8. When a parent instrument contains subschemes whose mitigation effects differ in direction or are uncertain, the parent instrument's Mitigation effect must not simply follow the judgement of any single class of subscheme; record it as Unknown (未知) unless the overall effect can be established.
 9. Do not include policy documents whose sole function is to regulate the application, filing/recordation, approval, development and construction, engineering quality, safety management, acceptance, or day-to-day administration of green or low-carbon projects (排除一般性项目开发建设管理规定). Although such documents may facilitate low-carbon project development, their project-management function does not itself constitute a climate mitigation or mitigation-relevant policy instrument as defined by IFCMA. However, if a document also contains standalone policy instruments that meet this database's inclusion criteria — for example environmental permitting requirements, mandatory technical or performance standards, land-use regulations, renewable energy grid-connection and dispatch rules, or fiscal subsidies — identify and assess those instruments separately for inclusion, so that the whole document is not recorded again as a single instrument.
+10. **Do not mechanically split one management chain into several instruments.** When one policy regime imposes several obligations on the same entities, classify each obligation by its main operating mechanism. Record separate instruments only when the obligations rest on independent, identifiable legal requirements with their own implementation mechanisms; merely involving different management steps within the same chain is not a ground for splitting. （不得仅因同一管理链条涉及不同管理环节而机械拆分。仅当各项义务具有独立、可识别的法律要求及各自的实施机制时，才分别记录为单独工具。）
+
+## Energy-related enterprise obligations: EEM / EMR / ESA boundary rules (2026-12-04 approach-table review)
+
+Adjudicated in `review/approach_review_decisions_20261204.md` §6. The three approaches share the same regulated entities (能源使用单位 / 重点用能单位) and the same statutory basis (节约能源法体系). They are distinguished by the primary legal obligation:
+
+| Approach | 主要法律义务 | Examples |
+|---|---|---|
+| **EEM 企业能源管理义务** (Enterprise energy management obligation, Framework standards) | Establish and maintain an internal energy management system and continuous compliance obligations — management posts and institutions, energy management system (GB/T 23331 / ISO 50001), responsible-person duties, continuous monitoring and improvement mechanisms | CHNFRMEEMI01S000 重点用能单位节能管理制度 |
+| **EMR 能源计量要求** (Energy metering requirements, Framework standards) | Metering infrastructure and data quality — metering point configuration, instrument accuracy classes, verification/calibration | CHNFRMEMRI01S000 GB 17167-2025 |
+| **ESA 能源统计与审计** (Energy statistics and audit, Reporting requirements) | Statistics, reporting and audit obligations owed to external parties — periodic statistical submissions, energy utilisation reports, energy audits, disclosure | CHNREPESAI01S000/02S000/03S000 |
+
+Splitting rule: where one rule creates obligations in more than one layer, file the instrument under the layer of its main legal obligation; where the same rule creates a standalone reporting obligation separable from the management requirement, that reporting obligation is recorded under the information instrument (ESA) with cross-references both ways. Do not create an instrument merely because a management chain contains measurement, reporting or audit steps (see mixed-mechanism rule 10).
 
 ## Subsidies / Public investment / Administered prices: boundary rules (2026-12-01 classification review)
 

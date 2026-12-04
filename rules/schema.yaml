@@ -422,6 +422,12 @@ global_validation_rules:
         Capacity building and public awareness: CBA
         Voluntary information instruments: VII
         Voluntary trading systems: VTS
+        # Historical code collision (2026-12-04 approach-table review, issue 5): group "Voluntary targets"
+        # and approach "Voluntary recycling target" both carry code VTG, so IDs read CHNVTGVTG... .
+        # Retained deliberately: renaming either would change live instrument IDs (CHNVTGVTGI01S000 /
+        # CHNVTGVCPI01S000) and break evidence-log cross-references. No functional impact — group and
+        # approach codes live in different ID slots. Keep as-is unless a new VTG-group instrument forces
+        # a rename; then rename the path code (not the group code) before recording it.
         Voluntary targets: VTG
       # Legacy singular group names retained as CLI aliases (same codes):
         Subsidy: SUB
@@ -436,7 +442,6 @@ global_validation_rules:
         Voluntary trading system: VTS
         Voluntary recycling target: VTG
       approach:
-        Carbon contract for difference: CCD
         Feebate: FEE
         "Concessional loans, loan guarantees and credit support": CLG
         Central bank green collateral framework: CGF
@@ -454,7 +459,6 @@ global_validation_rules:
         Recycling and treatment subsidy: RTS
         Low-emission equipment purchase subsidy: MPS
         Performance-based technology deployment subsidy: TDR
-        Demand response compensation: DRC
         Enterprise investment subsidy: EIS
         GHG tax: GHT
         CIT incentive: CIT
@@ -496,11 +500,11 @@ global_validation_rules:
         Education system integration: ESI
         Sustainable finance taxonomy: SFT
         Voluntary carbon neutrality frameworks: VCN
-        Voluntary carbon market: VCM
         Voluntary certification and labelling scheme: VLB
         Sustainable finance product standards and labels: SFP
         Voluntary information disclosure: VID
         Voluntary benchmarking and recognition schemes: VBR
+        # Approach code VTG deliberately shares the group code "Voluntary targets" — see collision note above.
         Voluntary recycling target: VTG
         Voluntary capacity provision and grid-connection commitments: VCP
         Speed limits: SPD
@@ -570,10 +574,9 @@ global_validation_rules:
         Two-part heat tariff: TPT
         Green public procurement: GPP
         Strategic environmental assessment: SEA
-        Climate performance assessment and evaluation: CPA
+        Climate performance assessment and evaluation: CPE
         Environmental impact assessment: EIA
         Energy and carbon review for investment projects: ECR
-        Mandatory cleaner production audits: EAR
         Cleaner production audit: CPA
         Building energy information disclosure: BEP
         Ship energy consumption reporting: SEC
@@ -671,6 +674,8 @@ global_validation_rules:
       - "Distinguish the government's own investment, procurement, and decision rules from regulatory obligations imposed on enterprises or projects. Whether the regulated entity is the government or a non-government agent determines the Government investment and consumption vs Regulatory category."
       - "Voluntary participation does not imply the Voluntary approaches category. Distinguish voluntary project development, voluntary purchase, and voluntary trading participation from voluntary trading systems, government-issued offset credits, and mandatory compliance arrangements; the binding test is the operating mechanism and the legal obligation."
       - "For CCPID-specific groups or approaches, record their IFCMA correspondence (alignment status) and the extension rationale to preserve international comparability."
+      - "When one policy regime imposes several obligations on the same entities, classify each obligation by its main operating mechanism. Record separate instruments only when the obligations rest on independent, identifiable legal requirements with their own implementation mechanisms (e.g. EEM / EMR / ESA); do not mechanically split a single management chain merely because it involves different management steps."
+      - "当同一制度对相同主体施加多项义务时，按各项义务的主要运行机制分别归类。仅当各项义务具有独立、可识别的法律要求及各自的实施机制时（如 EEM/EMR/ESA），才分别记录为单独工具；不得仅因涉及不同管理环节而机械拆分同一管理链条。"
   emission_sector:
     rule: "The Emission sector is determined by the assets and activities regulated by the instrument and their corresponding GHG emission sources, referencing IPCC emission source categories."
     rule_cn: "排放部门依据政策工具所规制的资产、活动及其对应温室气体排放源确定（参考 IPCC 排放源部门分类）。"
@@ -727,7 +732,6 @@ allowed_values:
   #     mechanism; compare separately against IFCMA.
   Group_Approach_dependencies:
     Subsidies:
-      - Carbon contract for difference
       - Feebate
       - Concessional loans, loan guarantees and credit support
       - Central bank green collateral framework
@@ -745,7 +749,6 @@ allowed_values:
       - Recycling and treatment subsidy
       - Low-emission equipment purchase subsidy
       - Performance-based technology deployment subsidy
-      - Demand response compensation
       - Enterprise investment subsidy
     Taxes:
       - GHG tax
@@ -802,7 +805,6 @@ allowed_values:
       - Mandatory waste sorting
       - Green finance governance framework
       - Financial institution environmental performance evaluation
-      - Mandatory cleaner production audits
       - Environmental impact assessment
       - Energy and carbon review for investment projects
     Performance standards:
@@ -878,13 +880,11 @@ allowed_values:
       - Sustainable finance product standards and labels
       - Voluntary information disclosure
       - Voluntary benchmarking and recognition schemes
-    Voluntary trading systems:
-      - Voluntary carbon market
+    Voluntary trading systems: []
     Voluntary targets:
       - Voluntary recycling target
       - Voluntary capacity provision and grid-connection commitments
   Approach:
-    - Carbon contract for difference
     - Feebate
     - Concessional loans, loan guarantees and credit support
     - Central bank green collateral framework
@@ -902,7 +902,6 @@ allowed_values:
     - Recycling and treatment subsidy
     - Low-emission equipment purchase subsidy
     - Performance-based technology deployment subsidy
-    - Demand response compensation
     - Enterprise investment subsidy
     - GHG tax
     - CIT incentive
@@ -944,7 +943,6 @@ allowed_values:
     - Education system integration
     - Sustainable finance taxonomy
     - Voluntary carbon neutrality frameworks
-    - Voluntary carbon market
     - Voluntary certification and labelling scheme
     - Sustainable finance product standards and labels
     - Voluntary information disclosure
@@ -1002,7 +1000,6 @@ allowed_values:
     - Climate performance assessment and evaluation
     - Environmental impact assessment
     - Energy and carbon review for investment projects
-    - Mandatory cleaner production audits
     - Cleaner production audit
     - Port ship shore power requirements
     - Renewable energy system installation requirements for buildings
