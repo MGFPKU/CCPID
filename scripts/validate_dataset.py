@@ -223,6 +223,7 @@ DEFAULT_OFFICIAL_DOMAIN_SUFFIXES = (
     ".nafmii.org.cn",  # National Association of Financial Market Institutional Investors
     ".casc.org.cn",  # Accounting Standards Committee (Ministry of Finance)
     ".spc.org.cn",  # China Standards Online Service (China Standards Press)
+    ".cnis.ac.cn",  # National Digital Standards Library (China National Institute of Standardization)
     ".cets.org.cn",  # National carbon market information portal
     ".cbeex.com.cn",  # China Beijing Green Exchange
     ".energylabel.com.cn",  # China Energy Label portal
