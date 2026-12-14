@@ -169,3 +169,15 @@ Per CLAUDE.md superseded-standards rule and user confirmation of the earliest-ve
 4. ~~Methodology line: no automatic inclusion of green policies (一.5)~~ — done (classification structure.md item 7)
 5. ~~Section 三 ~11 new instruments~~ — done 2026-11-19 (15 rows, see 三.4)
 6. ~~Mitigation effects field (八.2)~~ — field already exists in all templates; adjudication corrected 2026-11-18. ~~SLB label scope (四)~~ — resolved 选项① (national market self-regulation rules), implemented in CN+EN descriptions + evidence log. ~~Optional: mark 未知 for 错峰生产/限塑/排污许可/三线一单~~ — done 2026-11-18: FRMPSMI01/TECBPPI01/FRMPDPI01/FRMEEZI01 减缓效果 正向→未知 (CN+EN CSVs + generator pins + 4 evidence entries), pipeline 6/6
+
+## Follow-up implementation round 2026-12-14 (待办 #16–#19)
+
+**#16 VOCs 环保税试点子方案（财税〔2026〕50号）— CHNTAXEPTI01S001.** 依据 2025-10-28 全国人大常委会修改环境保护税法的决定（主席令第六十二号，增设第二十七条授权）及财政部、税务总局、生态环境部《征收挥发性有机物环境保护税试点实施办法》（财税〔2026〕50号，2026-07-08 成文，2027-01-01 施行）建档为 CHNTAXEPTI01S000 的子方案：印刷、石油煤炭及其他燃料加工、化学原料和化学制品制造、医药制造、炼铁炼钢、通用设备制造、专用设备制造、汽车制造 8 个行业；税额幅度 8–12 元/污染当量（污染当量值 0.95 千克）；大气环境绩效 A 级减按 50%、B 级减按 75% 征收。减缓相关性=间接、减缓效果=未知。父行 CHNTAXEPTI01S000 描述/最近修订（28/10/2025）/最近修订（详情）/法律文件名称同步更新；父行排放部门由"跨部门"细化为 能源；工业；建筑；废弃物、经济行业补充 C18/C19/C21/C28/C29 以满足父/子方案聚合校验。
+
+**#17 测土配方施肥描述补充 — CHNCBATGCI04S000.** 在《农业绿色发展技术导则（2018—2030年）》描述中插入测土配方施肥绿色技术路径段落（化肥减施增效、减少不合理施肥及潜在 N₂O 排放），政策包补记 农业农村减排固碳实施方案（农科教发〔2022〕2号）。
+
+**#18 重点行业大气环境绩效分级管理 — CHNVIIVBRI08S000.** 依据生态环境部办公厅、中国人民银行办公厅、国家税务总局办公厅《关于加强重点行业大气环境绩效分级管理的指导意见》（环办大气〔2026〕2号，2026-01-13 成文、01-14 印发）建档（自愿性信息工具/自愿性对标与认定计划）：A/B/C/D 四级+A+ 级、短板原则、差异化监管激励（应急减排豁免、正面清单、排污权优先投放、VOCs 税优惠联动）。减缓相关性=间接、减缓效果=未知。
+
+**#19 政策包关联补充（13 行 CN + 1 行 EN-only）.** 按 2026-11-18 终审裁决补记政策包关联：固废计划（国发〔2025〕14号）→ ADPWTCI01/CITI05/VATI02/MWSI01/MWSI01S001/VTGVTGI01（RTSI01 追加、EPRI02/03 追加）；空气质量改善行动计划（国发〔2023〕24号）→ BFII01/ITGI02；EPR 方案（国办发〔2016〕99号）→ EPRI01（仅 EN 缺失，CN 已有）；PIVCBII08 → 固废计划＋污水处理减污降碳协同增效实施意见（发改环资〔2023〕1714号）。CN+EN 政策包同步、证据日志补记（90 条新条目 + 4 条修复条目）。
+
+**校验基线**：754→758 行（+2 工具 ×2 语言）；验证问题维持 40 条基线（38 非官方来源警示 + 2 信息工具行定量来源缺失，均系既有项）；流水线 6/6 通过。

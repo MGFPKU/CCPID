@@ -15202,6 +15202,137 @@ for _iid, _overrides in _VOLUNTARY_REVIEW_EXISTING.items():
 for _iid, _overrides in _VOLUNTARY_REVIEW_NEW.items():
     ROW_TRANSLATIONS.setdefault(_iid, {}).update(_overrides)
 
+# 2026-12-14 follow-up round: policy-package linkages (adjudicated), VOCs EPT subscheme,
+# air environmental performance rating instrument, soil-testing formula fertilisation supplement
+_FOLLOWUP_20261214_OVERRIDES: dict[str, dict[str, str]] = {
+    "CHNADPWTCI01S000": {
+        "Policy Package": "Action Plan for the Comprehensive Treatment of Solid Waste (Guo Fa [2025] No. 14)",
+    },
+    "CHNTAXCITI05S000": {
+        "Policy Package": "Action Plan for the Comprehensive Treatment of Solid Waste (Guo Fa [2025] No. 14)",
+    },
+    "CHNTAXVATI02S000": {
+        "Policy Package": "Action Plan for the Comprehensive Treatment of Solid Waste (Guo Fa [2025] No. 14)",
+    },
+    "CHNSUBRTSI01S000": {
+        "Policy Package": "14th Five-Year Plan for Circular Economy Development; Action Plan for the Comprehensive Treatment of Solid Waste (Guo Fa [2025] No. 14)",
+    },
+    "CHNTECBFII01S000": {
+        "Policy Package": "Action Plan for Continuous Improvement of Air Quality (Guo Fa [2023] No. 24)",
+    },
+    "CHNFRMITGI02S000": {
+        "Policy Package": "Action Plan for Continuous Improvement of Air Quality (Guo Fa [2023] No. 24)",
+    },
+    "CHNFRMMWSI01S000": {
+        "Policy Package": "Action Plan for the Comprehensive Treatment of Solid Waste (Guo Fa [2025] No. 14)",
+    },
+    "CHNFRMMWSI01S001": {
+        "Policy Package": "Action Plan for the Comprehensive Treatment of Solid Waste (Guo Fa [2025] No. 14)",
+    },
+    "CHNFRMEPRI01S000": {
+        "Policy Package": "Implementation Plan for the Extended Producer Responsibility System (SCGO [2016] No. 99)",
+    },
+    "CHNFRMEPRI02S000": {
+        "Policy Package": "Implementation Plan for the Extended Producer Responsibility System (SCGO [2016] No. 99); Action Plan for the Comprehensive Treatment of Solid Waste (Guo Fa [2025] No. 14)",
+    },
+    "CHNFRMEPRI03S000": {
+        "Policy Package": "Implementation Plan for the Extended Producer Responsibility System (SCGO [2016] No. 99); Action Plan for the Comprehensive Treatment of Solid Waste (Guo Fa [2025] No. 14)",
+    },
+    "CHNPIVCBII08S000": {
+        "Policy Package": "Action Plan for the Comprehensive Treatment of Solid Waste (Guo Fa [2025] No. 14); Implementation Opinions on Promoting Synergistic Enhancement of Pollution Reduction and Carbon Reduction in Wastewater Treatment (Fa Gai Huan Zi [2023] No. 1714)",
+    },
+    "CHNVTGVTGI01S000": {
+        "Policy Package": "Action Plan for the Comprehensive Treatment of Solid Waste (Guo Fa [2025] No. 14)",
+    },
+    "CHNCBATGCI04S000": {
+        "Policy Package": "Implementation Plan for Emission Reduction and Carbon Sequestration in Agriculture and Rural Areas (Nong Ke Jiao Fa [2022] No. 2)",
+        "Description": "The Agricultural Green Development Technical Guidance (2018-2030), issued by the Ministry of Agriculture and Rural Affairs, is an information instrument that provides the agricultural sector with the development direction and implementation pathways for green production technologies, aiming to comprehensively build an efficient, safe, low-carbon, circular, smart and integrated agricultural green development technology system. The Guidance takes green inputs, cost-saving and efficiency-enhancing technologies, eco-circular models, and green standards as its main lines of advance and sets out seven major tasks: developing green inputs; researching and developing green production technologies; developing green post-production value-added technologies; innovating green and low-carbon cropping and livestock structures and technology models; integrated green village development technologies and models; strengthening fundamental research on agricultural green development; and improving the green standards system. The Guidance is advanced in three tiers: key R&D, integrated demonstration, and scaled promotion, covering the full chain from basic research to field application. The Guidance identifies soil-testing and formulated fertilisation as a key green technology pathway for reducing fertiliser use while enhancing efficiency: it proposes research and demonstration of green technologies and models such as soil-testing and formulated fertilisation, replacement of chemical fertilisers with organic fertilisers in fruit, vegetable and tea production, healthy dairy cow and pig breeding, unified prevention and control of pests and diseases, and integrated rice-fish farming, and promotes the application of efficient formulated fertilisation technology. Soil-testing and formulated fertilisation reduces irrational fertilisation and potential nitrous oxide (N2O) emissions through soil nutrient testing, fertiliser formulation, technical guidance and professional services. The planning period is 2018-2030. The mitigation effect is recorded as unknown: this instrument is a voluntary, reference technical guide or promotion catalogue, and emission changes depend on the extent of enterprise adoption and implementation.",
+    },
+    "CHNTAXEPTI01S000": {
+        "Emission sector": "Energy; Industry; Buildings; Waste",
+        "Economic sector": "D35; C24; C23; C20; E38; C18; C19; C21; C28; C29",
+        "Description": "China's environmental protection tax, established under the Environmental Protection Tax Law of the People's Republic of China (adopted 25/12/2016 by the 25th Session of the 12th NPC Standing Committee, Presidential Order No. 61, effective 01/01/2018), is levied on enterprises, public institutions, and other producers and operators that directly discharge taxable pollutants into the environment. Taxable pollutants fall into four categories: air pollutants (1.2-12 yuan per pollution equivalent, with provincial governments authorised to set specific rates within this range), water pollutants (1.4-14 yuan per pollution equivalent), solid waste (5-1,000 yuan per tonne by type, including coal gangue, tailings, hazardous waste, smelting slag, fly ash, and furnace slag), and industrial noise (350-11,200 yuan per month based on excess decibel levels). Discharges of taxable pollutants from agricultural production (excluding large-scale livestock farming) and mobile sources such as motor vehicles and vessels are temporarily exempt. The tax replaced the pollutant discharge fee system in place since 2003, following a 'tax burden shift' principle to achieve a smooth transition. Annual revenue is approximately 20 billion yuan (2023). On 28 October 2025, the NPC Standing Committee adopted the Decision on Amending the Environmental Protection Tax Law (Presidential Decree No. 62), authorising the State Council to carry out pilot levying of environmental protection tax on volatile organic compounds other than those specified in the Table of Taxable Pollutants and Pollution Equivalent Values; accordingly, the Ministry of Finance, the State Taxation Administration and the Ministry of Ecology and Environment issued the Implementation Measures for the Pilot Levying of Environmental Protection Tax on Volatile Organic Compounds (Cai Shui [2026] No. 50). Effective 1 January 2027, the VOCs environmental protection tax is piloted in eight industries — printing, petroleum, coal and other fuel processing, chemical raw materials and chemical products manufacturing, pharmaceutical manufacturing, iron and steel smelting, general machinery manufacturing, special machinery manufacturing, and automobile manufacturing — at a rate range of 8-12 yuan per pollution equivalent; taxpayers with air environmental performance grade A pay at 50% of the tax payable and grade B at 75% (see subscheme CHNTAXEPTI01S001).",
+        "Last revision": "28/10/2025",
+        "Last revision (Details)": "On 28 October 2025, the 18th Session of the Standing Committee of the 14th National People's Congress adopted the Decision on Amending the Environmental Protection Tax Law of the People's Republic of China (Presidential Decree No. 62, effective upon promulgation), adding Article 27: the State Council, based on national economic and social development needs and environmental protection requirements, shall carry out pilot levying of environmental protection tax on enterprises, public institutions and other producers and operators that directly discharge volatile organic compounds other than those specified in the Table of Taxable Pollutants and Pollution Equivalent Values into the environment; the pilot implementation measures shall be formulated by the State Council and filed with the NPC Standing Committee. On 8 July 2026, the Ministry of Finance, the State Taxation Administration and the Ministry of Ecology and Environment, with State Council approval, jointly issued the Implementation Measures for the Pilot Levying of Environmental Protection Tax on Volatile Organic Compounds (Cai Shui [2026] No. 50), effective 1 January 2027.",
+        "Legal statute": "Environmental Protection Tax Law of the People's Republic of China (25/12/2016, Presidential Order No. 61); Implementing Regulations for the Environmental Protection Tax Law of the People's Republic of China (State Council Decree No. 693, 30/12/2017); Decision of the Standing Committee of the National People's Congress on Amending the Environmental Protection Tax Law of the People's Republic of China (28/10/2025, Presidential Decree No. 62)",
+    },
+    "CHNTAXEPTI01S001": {
+        "Policy Instrument ID": "CHNTAXEPTI01S001",
+        "Approach": "Environmental pollution tax",
+        "Emission sector": "Industry",
+        "Sub-sector": "Printing; Petroleum, coal and other fuel processing; Chemical raw materials and chemical products manufacturing; Pharmaceutical manufacturing; Steel; General machinery manufacturing; Special machinery manufacturing; Automobile manufacturing",
+        "English instrument name": "Environmental protection tax (VOCs pilot)",
+        "Policy Package": "N/A",
+        "Description": "The VOCs (volatile organic compounds) pilot subscheme of the environmental protection tax is established under Article 27, added by the Decision of the Standing Committee of the National People's Congress on Amending the Environmental Protection Tax Law (adopted 28 October 2025, Presidential Decree No. 62), and the Implementation Measures for the Pilot Levying of Environmental Protection Tax on Volatile Organic Compounds (Cai Shui [2026] No. 50, completed 8 July 2026), jointly issued by the Ministry of Finance, the State Taxation Administration and the Ministry of Ecology and Environment with State Council approval, effective 1 January 2027. The first batch of the pilot covers eight industries — printing, petroleum/coal and other fuel processing, chemical raw materials and chemical products manufacturing, pharmaceutical manufacturing, iron and steel smelting, general machinery manufacturing, special machinery manufacturing, and automobile manufacturing — which together account for over 70% of total industrial-source VOCs emissions. VOCs are levied as a single category of air pollutant; the taxable emission volume is the total emission volume minus the emissions of 18 substances such as benzene and toluene that are already taxed individually, and the pollution equivalent value is 0.95 kg. The tax rate range is 8-12 yuan per pollution equivalent, with specific applicable rates set by provincial-level people's governments within the range; taxpayers with air environmental performance grade A pay at 50% of the tax payable and grade B at 75%. VOCs are important precursors of ozone and fine particulate matter; the primary objective of this subscheme is air pollution control, the GHG mitigation mechanism is indirect, and the mitigation effect is recorded as unknown.",
+        "Objective": "Pollution control",
+        "Administrating authorities": "Ministry of Finance; State Taxation Administration; Ministry of Ecology and Environment",
+        "Asset": "N/A",
+        "Asset (Details)": "N/A",
+        "Asset (Other)": "N/A",
+        "Asset (Cut-off range)": "N/A",
+        "Agent": "Firms",
+        "Agent (Detail)": "Enterprises, public institutions and other producers and operators that directly discharge taxable VOCs into the environment. Entities not subject to pollutant discharge permit management, or whose discharge permit does not identify VOCs emissions, are temporarily exempt.",
+        "Activity": "Discharge of air pollutants",
+        "Activity (Details)": "VOCs are levied as a single category of air pollutant; the taxable emission volume is the total emission volume minus the emissions of 18 substances such as benzene and toluene that are already taxed individually; the VOCs pollution equivalent value is 0.95 kg.",
+        "Intensity (Value)": "8-12",
+        "Intensity (Unit)": "yuan/pollution equivalent",
+        "Intensity (Details)": "Source: Implementation Measures for the Pilot Levying of Environmental Protection Tax on Volatile Organic Compounds (Cai Shui [2026] No. 50). Within the statutory air-pollutant range of 1.2-12 yuan per pollution equivalent under the Environmental Protection Tax Law, the VOCs tax rate range is set at 8-12 yuan per pollution equivalent; specific applicable rates are determined by provincial, autonomous region and municipal people's governments within the range, taking into account regional atmospheric environmental carrying capacity, VOCs emission status and socio-economic and ecological development goals.",
+        "Requirement specification": "N/A",
+        "Compliance calculation methodology I": "Tax payable = number of pollution equivalents × specific applicable tax rate; number of pollution equivalents = taxable emission volume (kg) ÷ pollution equivalent value (0.95 kg).",
+        "Compliance calculation methodology II": "N/A",
+        "Tax and Tax Incentive: annual revenue": "N/A (the pilot has not yet started; no annual revenue data are reportable yet)",
+        "Tax and Tax Incentive: earmarked revenue": "All tax revenue accrues to local governments and is managed within the general public budget",
+        "Tax and Tax Incentive: annual revenue forgone": "Taxpayers with air environmental performance grade A pay at 50% of the tax payable and grade B at 75%; tax preferences are not granted on the basis of emission concentration values (Source: Cai Shui [2026] No. 50).",
+        "GHG emission coverage (absolute)": "N/A",
+        "GHG emission coverage (% domestic emissions)": "N/A",
+        "Economic sector": "C18; C19; C20; C21; C24; C28; C29",
+        "GHGs affected": "CO2",
+        "Mitigation co-benefits": "Pollution control",
+        "Legal statute": "Implementation Measures for the Pilot Levying of Environmental Protection Tax on Volatile Organic Compounds (Cai Shui [2026] No. 50); Decision of the Standing Committee of the National People's Congress on Amending the Environmental Protection Tax Law of the People's Republic of China (28 October 2025, Presidential Decree No. 62)",
+        "Legal document": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk10/202607/t20260724_1162734.html",
+        "Other weblinks": "https://www.gov.cn/yaowen/liebiao/202510/content_7046195.htm",
+    },
+    "CHNVIIVBRI08S000": {
+        "Policy Instrument ID": "CHNVIIVBRI08S000",
+        "Approach": "Voluntary benchmarking and recognition schemes",
+        "Emission sector": "Industry",
+        "Sub-sector": "Key industries (steel, coking, cement, flat glass, electrolytic aluminium, petrochemical, chemical, non-ferrous metals, etc.)",
+        "English instrument name": "Air Environmental Performance Rating for Key Industries",
+        "Policy Package": "N/A",
+        "Description": "Air environmental performance rating for key industries is established under the Guiding Opinions on Strengthening the Management of Air Environmental Performance Rating for Key Industries (Huan Ban Da Qi [2026] No. 2, completed 13 January 2026 and printed 14 January 2026), jointly issued by the General Office of the Ministry of Ecology and Environment, the General Office of the People's Bank of China and the General Office of the State Taxation Administration. Following the principles of voluntary participation, fairness and openness, differentiated management and innovation-driven development, and the mechanism of national coordination, provincial organisation and municipal implementation, enterprises in key industries are rated by air environmental performance. Performance grades are in principle divided into four levels A/B/C/D, simplified to three levels A/B/C for industries with simpler equipment, processes and treatment; an A+ grade is additionally selected among grade-A enterprises. Rating follows the 'weakest-link principle': the lowest grade across indicators determines the enterprise's performance grade. Rating indicators cover the full chain of source, process and end-of-pipe management, including equipment level, process level, energy cleanliness level, pollution treatment technology, air pollutant emission level (emission limits), fugitive emission control level, monitoring level, environmental management level, transport mode and transport management level. Differentiated supervision and incentives apply by grade: during heavy pollution weather emergency response, grade A and above enterprises may take emission reduction measures autonomously, grade B enterprises may take fewer emergency reduction measures; advanced enterprises are prioritised for inclusion in the positive list of ecological environment supervision and law enforcement; advanced enterprises are encouraged to release surplus emission permits to market trading first; new, reconstructed and expanded projects meeting conditions in key air pollution prevention and control regions are prioritised for support if they can reach grade A performance. The VOCs environmental protection tax pilot reduces tax payable by 50% for grade-A taxpayers and 75% for grade-B taxpayers. The rating incentivises enterprises to improve energy cleanliness and implement source substitution and process control; the GHG mitigation mechanism is indirect and the mitigation effect is recorded as unknown.",
+        "Objective": "Pollution control",
+        "Administrating authorities": "Ministry of Ecology and Environment; People's Bank of China; State Taxation Administration",
+        "Asset": "Production facilities and pollution treatment facilities of enterprises in key industries",
+        "Asset (Details)": "Rating indicators cover enterprise equipment level, process level, energy cleanliness level, pollution treatment technology, air pollutant emission level (emission limits), fugitive emission control level, monitoring level, environmental management level, transport mode and transport management level, covering the full chain of source, process and end-of-pipe management; enterprises involved in multiple industries are rated by industry, with the lowest grade taken as the overall performance grade.",
+        "Asset (Other)": "N/A",
+        "Asset (Cut-off range)": "N/A",
+        "Agent": "Firms",
+        "Agent (Detail)": "Enterprises in key industries apply for performance rating voluntarily; provincial ecology and environment departments organise rating within their administrative regions and rate grade A and B enterprises, municipal departments organise enterprise application, conduct preliminary review of grade A and B enterprises and rate grade C and below enterprises; the Ministry of Ecology and Environment selects A+ enterprises among grade A enterprises.",
+        "Activity": "Registration, licensing or other administrative tasks",
+        "Activity (Details)": "Enterprises in key industries voluntarily apply for air environmental performance rating; grades are determined after municipal preliminary review and provincial rating. The Ministry of Ecology and Environment operates the national unified performance rating work platform, integrating enterprise application, review and rating, publicity of rating upgrade and downgrade results, and grade inquiry.",
+        "Intensity (Value)": "N/A",
+        "Intensity (Unit)": "N/A",
+        "Intensity (Details)": "N/A",
+        "Requirement specification": "1) Performance grades are in principle divided into four levels A/B/C/D: grade A means all indicators reach the industry's advanced level, grade B means the indicators reach the industry's good level, grade C means the industry's medium level, and grade D means compliance with the most basic requirements of laws, regulations and standards; 2) for industries with simpler equipment, processes and treatment, the classification is simplified to three levels A/B/C; 3) rating follows the 'weakest-link principle', with the lowest grade across indicators determining the enterprise's performance grade; 4) the Ministry of Ecology and Environment selects A+ enterprises among grade A enterprises, which must adopt internationally leading innovative and breakthrough equipment or technologies in continuous and stable operation for more than two years, with significant pollution reduction and carbon reduction effects; 5) provincial ecology and environment departments review grade A enterprises at least once every five years from the rating date; 6) where previously issued performance rating documents of the Ministry of Ecology and Environment are inconsistent with these Opinions, these Opinions prevail.",
+        "Compliance calculation methodology I": "N/A",
+        "Compliance calculation methodology II": "N/A",
+        "Incentives for Participation": "During heavy pollution weather emergency response, grade A and above enterprises may take emission reduction measures autonomously and grade B enterprises may take fewer emergency reduction measures, while enterprises with low performance grades strictly take emergency reduction measures in accordance with the law; advanced enterprises meeting conditions are prioritised for inclusion in the positive list of ecological environment supervision and law enforcement, and are generally not subject to on-site law enforcement inspection except where there are clear clues of violations or 'physical examination' assistance; advanced enterprises are encouraged to release surplus emission permits to market trading first; new, reconstructed and expanded projects meeting conditions in key air pollution prevention and control regions are prioritised for support if they can reach grade A performance; the pilot levying of environmental protection tax on VOCs reduces tax payable by 50% for grade-A taxpayers and 75% for grade-B taxpayers.",
+        "Monitoring": "The Ministry of Ecology and Environment operates the national unified performance rating work platform, integrating enterprise application, review and rating, publicity of rating upgrade and downgrade results, and grade inquiry; the Ministry of Ecology and Environment focuses on spot checks of grade A and above enterprises, and provincial and municipal levels focus on spot checks of grade A and B enterprises; any entity or individual may inquire about enterprise performance grade information through the platform and report problems.",
+        "Sanctions for non-compliance": "Enterprises that fail to meet indicator requirements or have committed malicious environmental violations of air pollution prevention and control that have been administratively punished with serious consequences are ordered by law to rectify or are downgraded, and the results are disclosed to the public through the platform.",
+        "GHG emission coverage (absolute)": "N/A (this instrument is a voluntary rating system; emission coverage depends on the number and scale of voluntarily applying enterprises)",
+        "GHG emission coverage (% domestic emissions)": "N/A (voluntary instrument; the share of covered emissions depends on voluntary participation)",
+        "Economic sector": "C10; C11; C12; C13; C14; C15; C16; C17; C18; C19; C20; C21; C22; C23; C24; C25; C26; C27; C28; C29; C30; C31; C32; C33",
+        "GHGs affected": "CO2",
+        "Mitigation co-benefits": "Pollution control; Energy conservation",
+        "Legal statute": "Guiding Opinions on Strengthening the Management of Air Environmental Performance Rating for Key Industries (Huan Ban Da Qi [2026] No. 2)",
+        "Legal document": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk05/202601/t20260119_1140965.html",
+        "Other weblinks": "N/A",
+    },
+}
+
+for _iid, _overrides in _FOLLOWUP_20261214_OVERRIDES.items():
+    ROW_TRANSLATIONS.setdefault(_iid, {}).update(_overrides)
+
 if __name__ == "__main__":
 
 
