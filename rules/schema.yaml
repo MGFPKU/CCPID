@@ -552,9 +552,11 @@ global_validation_rules:
         Methane emission standards: MTL
         Ship carbon intensity standards: SCM
         Solar factor requirements for windows: SFW
+        Industrial ultra-low emission performance standards: ULE
         Bans and phase-outs of fossil fuel based power generation plants: BFP
         Bans and phase-outs of fossil fuel extraction: BFE
         Bans and phase-outs of fossil fuel heating systems: BFH
+        Bans and phase-outs of fossil fuel industrial equipment: BFI
         Bans and phase-outs of ICE vehicles: BIV
         Bans and phase-outs of short haul flights: BSF
         Bans and phase-outs of ozone-depleting substances: ODS
@@ -572,6 +574,7 @@ global_validation_rules:
         Capacity pricing mechanism: CPM
         Time-of-use pricing: TOU
         Two-part heat tariff: TPT
+        Waste treatment charges: WTC
         Green public procurement: GPP
         Strategic environmental assessment: SEA
         Climate performance assessment and evaluation: CPE
@@ -779,6 +782,7 @@ allowed_values:
       - Capacity pricing mechanism
       - Time-of-use pricing
       - Two-part heat tariff
+      - Waste treatment charges
     Labels:
       - Energy labels for buildings
       - Energy labels for products and appliances
@@ -831,11 +835,13 @@ allowed_values:
       - Methane emission standards
       - Ship carbon intensity standards
       - Solar factor requirements for windows
+      - Industrial ultra-low emission performance standards
       - Speed limits
     Technology standards:
       - Bans and phase-outs of fossil fuel based power generation plants
       - Bans and phase-outs of fossil fuel extraction
       - Bans and phase-outs of fossil fuel heating systems
+      - Bans and phase-outs of fossil fuel industrial equipment
       - Bans and phase-outs of ICE vehicles
       - Bans and phase-outs of short haul flights
       - Bans and phase-outs of ozone-depleting substances
@@ -926,6 +932,7 @@ allowed_values:
     - Offset credits
     - Time-of-use pricing
     - Two-part heat tariff
+    - Waste treatment charges
     - Energy labels for buildings
     - Energy labels for products and appliances
     - Energy labels for vehicles
@@ -978,9 +985,11 @@ allowed_values:
     - Methane emission standards
     - Ship carbon intensity standards
     - Solar factor requirements for windows
+    - Industrial ultra-low emission performance standards
     - Bans and phase-outs of fossil fuel based power generation plants
     - Bans and phase-outs of fossil fuel extraction
     - Bans and phase-outs of fossil fuel heating systems
+    - Bans and phase-outs of fossil fuel industrial equipment
     - Bans and phase-outs of ICE vehicles
     - Bans and phase-outs of short haul flights
     - Bans and phase-outs of ozone-depleting substances

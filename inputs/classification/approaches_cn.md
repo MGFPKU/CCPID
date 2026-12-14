@@ -58,6 +58,7 @@
 | Capacity pricing mechanism | 容量电价机制 | 对发电企业提供可用发电容量单独给予报酬的机制，与其实际发电量分开核算。采取政府按可用容量单位核定支付标准的形式。该机制旨在保障资源充裕性和电网可靠性，尤其是在可变可再生发电占比提高的背景下。减缓相关性为间接，可为正向、负向或不确定，取决于容量支付的技术资格范围和资质标准设计。 | 新增路径 |
 | Time-of-use pricing | 分时电价 | 政府将电价按日内时段实行差异化定价的机制，通常设置高峰、平段、低谷等时段价格，引导用电需求避开高峰时段。典型要素包括政府设定的峰谷价差比例和时段划分，以及电网企业对符合条件的用户执行分时电价的义务。减缓相关性为间接，通过促进可再生能源消纳和降低对化石燃料调峰发电的依赖发挥作用。 | 新增路径 |
 | Two-part heat tariff | 两部制热价 | 供热价格由固定基本热价和按用热量计量的变动热价两部分构成的定价机制，其中基本热价覆盖用户按建筑面积或合同容量分摊的供热容量成本，计量热价按实际用热量收取。通过将固定容量成本与按量计费分离并要求安装供热计量装置，激励用户节约用热。减缓相关性为间接。 | 新增路径 |
+| Waste treatment charges | 城市生活垃圾处理收费 | 政府对城市生活垃圾的收集、运输和处理实行按成本回收原则核定的政府定价经营服务性收费制度，费用由垃圾产生者（居民、单位）缴纳。典型要素包括：产生者付费原则；分类计价和计量收费；收费标准由价格主管部门按补偿收集、运输和处理成本并合理盈利的原则核定；以及收费专项用于垃圾处理设施建设和运行。与垃圾焚烧税（WIT）的区别在于，本工具为对垃圾处理服务收取的费用（行政定价类工具），而非对焚烧处置行为按单位数量征收的税。减缓相关性为间接：通过收费促进垃圾减量分类、减少填埋甲烷排放并支持资源回收利用。 | 新增路径 |
 
 ### Trading systems 交易机制
 
@@ -158,6 +159,7 @@
 | Methane emission standards | 甲烷排放标准 | 甲烷排放标准是对指定排放源甲烷排放设定约束性限值的绩效标准，包括通过浓度阈值和禁排要求限制煤矿抽采瓦斯排放。典型要素包括抽采瓦斯排放的浓度限值、禁止高浓度瓦斯直接排放、对新老设施设定分阶段实施日期，以及监测要求。与温室气体排放报告的区别在于，该工具施加的是约束性排放限值而非报告义务。 | 细分路径 |
 | Ship carbon intensity standards | 船舶碳强度标准 | 船舶碳强度标准是要求中国籍国际航行船舶满足碳强度指标（年度营运碳强度评级，达到值对比要求值）和现有船舶能效要求的绩效标准，与国际MARPOL附则VI义务衔接。典型要素包括年度营运碳强度达到值的计算与报告、含年度折减系数的碳强度要求值、A至E评级，以及连续三年评为D级或评为E级船舶须制定纠正行动计划。与船舶能耗数据报告的区别在于，该工具在报告数据基础上施加约束性绩效要求，而非仅设报告义务。 | 细分路径 |
 | Solar factor requirements for windows | 窗户太阳得热系数要求 | 太阳因子（也称太阳得热系数 SHGC 或 g 值）衡量有多少太阳辐射透过窗户并造成室内得热。 | 细分路径 |
+| Industrial ultra-low emission performance standards | 工业超低排放绩效标准 | 工业超低排放绩效标准是对重点行业工业排放源设定严于现行排放标准的超低排放限值（涵盖有组织排放、无组织排放、清洁运输和环境管理等维度），并要求存量设施限期改造达标的绩效标准。典型要素包括：分行业设定大气污染物超低排放限值；对清洁运输提出量化比例要求（如铁路、水路、管道等清洁运输比例要求，未达标部分使用新能源或国六排放标准车辆）；对无组织排放控制提出封闭储存、密闭输送等要求；以及设定存量设施达标改造的完成时限。减缓相关性通常为间接，通过减污降碳协同（淘汰落后工艺装备、燃料和运输结构调整、能效提升）控制重点行业二氧化碳排放。 | 新增路径 |
 | Speed limits | 速度限值 | 速度限值规定机动车辆在道路上行驶的最高允许速度。通过强制降低高速公路和一般道路的车辆行驶速度，降低燃料消耗和温室气体排放。速度限值通常以公里/小时（km/h）为单位，可按道路类型、车辆类型和气象条件分级设定。 | 直接对应 |
 
 ### Technology standards 技术标准
@@ -167,6 +169,7 @@
 | Bans and phase-outs of fossil fuel based power generation plants | 化石燃料发电厂禁建和淘汰 | 禁止新建化石燃料发电厂和/或设定有约束力的既有电厂关停期限的规制工具。 | 直接对应 |
 | Bans and phase-outs of fossil fuel extraction | 化石燃料开采禁止和淘汰 | 禁止新的化石燃料开采活动和/或设定有约束力的既有开采作业关停期限的规制工具。 | 细分路径 |
 | Bans and phase-outs of fossil fuel heating systems | 化石燃料供暖系统禁止和淘汰 | 禁止新安装化石燃料供暖系统和/或设定有约束力的既有系统淘汰期限的规制工具。 | 直接对应 |
+| Bans and phase-outs of fossil fuel industrial equipment | 化石燃料工业设备禁止和淘汰 | 禁止新安装化石燃料工业设备和/或设定有约束力的既有设备淘汰期限的规制工具。典型措施包括：禁止新建或新增特定化石燃料工业设备（如燃料类煤气发生炉）；对重点区域取缔或限期淘汰特定工业炉窑（如燃煤热风炉、燃煤加热烘干炉窑、固定床间歇式煤气发生炉）；以及要求新改扩建工业炉窑原则上采用清洁低碳能源。与化石燃料供暖系统禁止和淘汰（BFH）的区别在于，本路径覆盖的是工业生产设备（工业炉窑、煤气发生炉等），而非建筑供暖系统。减缓相关性为直接，通过工业炉窑的清洁能源替代减少工业燃煤和燃料燃烧排放。 | 新增路径 |
 | Bans and phase-outs of ICE vehicles | 内燃机车辆禁止和淘汰 | 设定有约束力的未来日期，在该日期之后禁止在管辖范围内销售或注册新的内燃机车辆的规制工具。 | 细分路径 |
 | Bans and phase-outs of short haul flights | 短途航班禁止和淘汰 | 禁止或在存在可行低碳替代方案（如铁路）的航线上设定有约束力的短途商业航班淘汰期限的规制工具。 | 细分路径 |
 | Biofuel quotas for aviation fuels | 航空燃料生物燃料配额 | 生物燃料配额规定可混合成特定燃料类型的各种组分的允许比例和特征。混合可能包括组合不同等级的汽油、柴油、生物柴油、乙醇、氢或其他替代燃料，用于航空运输燃料。它们也称为燃料掺混标准。 | 直接对应 |
@@ -337,9 +340,11 @@
 | Methane emission standards | 甲烷排放标准 | MTL |
 | Ship carbon intensity standards | 船舶碳强度标准 | SCM |
 | Solar factor requirements for windows | 窗户太阳得热系数要求 | SFW |
+| Industrial ultra-low emission performance standards | 工业超低排放绩效标准 | ULE |
 | Bans and phase-outs of fossil fuel based power generation plants | 化石燃料发电厂禁建和淘汰 | BFP |
 | Bans and phase-outs of fossil fuel extraction | 化石燃料开采禁止和淘汰 | BFE |
 | Bans and phase-outs of fossil fuel heating systems | 化石燃料供暖系统禁止和淘汰 | BFH |
+| Bans and phase-outs of fossil fuel industrial equipment | 化石燃料工业设备禁止和淘汰 | BFI |
 | Bans and phase-outs of ICE vehicles | 内燃机车辆禁止和淘汰 | BIV |
 | Bans and phase-outs of short haul flights | 短途航班禁止和淘汰 | BSF |
 | Biofuel quotas for aviation fuels | 航空燃料生物燃料配额 | BQA |
@@ -361,6 +366,7 @@
 | Capacity pricing mechanism | 容量电价机制 | CPM |
 | Time-of-use pricing | 分时电价 | TOU |
 | Two-part heat tariff | 两部制热价 | TPT |
+| Waste treatment charges | 城市生活垃圾处理收费 | WTC |
 | Green public procurement | 绿色公共采购 | GPP |
 | Strategic environmental assessment | 战略环境评价 | SEA |
 | Climate considerations in public investment appraisal | 公共投资评估中的气候因素考量 | CIP |
